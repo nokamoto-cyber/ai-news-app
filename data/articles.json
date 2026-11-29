@@ -1,60 +1,62 @@
 {
-  "updated_at": "2026-11-28 12:42",
+  "updated_at": "2026-11-29 11:47",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
-      "title_ja": "AIによる自動テストから手動テストに戻った話",
+      "title_ja": "AIテスト自動化を作ったけれど、手作業に戻った話",
       "url": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
-      "likes": 101,
-      "comments": 111,
+      "likes": 105,
+      "comments": 121,
       "published_at": "2026-11-26",
       "lang": "en",
-      "score": 341.0,
+      "score": 355.0,
       "summary": [
-        "AIで仕事を自動化することの難しさ",
-        "AIは完璧でなく人の目や感覚も必要",
-        "今後のAIとの付き合い方を考えるきっかけに"
+        "AIを使って仕事を自動化しても、完璧ではないことがあります。",
+        "手間を減らそうとAIを使っても、結局手動の方が良い場合も。",
+        "AIの活用は慎重に、人間とのバランスが大切だと分かります。"
       ],
-      "highlight": "AIが万能ではないと分かり、人の役割の重要性が再認識された"
+      "highlight": "AIは便利ですが、人間の判断や手作業の重要性が再認識されました。"
     },
     {
       "rank": 2,
       "source": "note",
-      "title": "人類が167年解けなかったリーマン予想をAIが解いた。人間はまだ中身を読めていない",
-      "title_ja": "人類が167年解けなかったリーマン予想をAIが解いた。人間はまだ中身を読めていない",
-      "url": "https://note.com/nanairo5503/n/n809020e975a2",
+      "title": "作業！！コレだけ！",
+      "title_ja": "作業！！コレだけ！",
+      "url": "https://note.com/huge_peony9726/n/na0d1249b43df",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-11-28",
+      "published_at": "2026-11-29",
       "lang": "ja",
-      "score": 71.0,
+      "score": 78.0,
       "summary": [
-        "AIが１６７年も解かれなかった数学の超難問を解決しました。",
-        "これは人間の常識を超えるAIの能力が証明された出来事です。",
-        "今後、AIがもっと多くの難しい問題解決に役立つでしょう。"
+        "AIが人の作業をほとんど肩代わりする",
+        "面倒な作業をAIが代わりにしてくれる",
+        "誰でも仕事が楽になり自由な時間が増える"
       ],
-      "highlight": "人間が１６７年も解けなかった超難問を、AIが解決できるようになった。"
+      "highlight": "AIが面倒な作業を代わりに行うことで、人の手間が劇的に減った"
     },
     {
       "rank": 3,
       "source": "Zenn",
-      "title": "反AI寄りだったSES出身エンジニアが、ゴリゴリAI駆動開発のコンサルに入って感じたこと",
-      "title_ja": "反AI寄りだったSES出身エンジニアが、ゴリゴリAI駆動開発のコンサルに入って感じたこと",
-      "url": "https://zenn.dev/masa_vivo/articles/f859f5862da207",
-      "likes": 3,
+      "title": "AIエージェントにモデリングからMakerWorld登録まで任せて、スマホから3Dプリントする",
+      "title_ja": "AIエージェントにモデリングからMakerWorld登録まで任せて、スマホから3Dプリントする",
+      "url": "https://zenn.dev/optimisuke/articles/muse-3dprint-makerworld",
+      "likes": 2,
       "comments": 0,
-      "published_at": "2026-11-27",
+      "published_at": "2026-11-28",
       "lang": "ja",
-      "score": 39.0,
+      "score": 38.0,
       "summary": [
-        "AIを否定していた人が、使う良さに気づいた",
-        "AIで仕事が驚くほど効率よく進む",
-        "AIは私たちの仕事を変える力がある"
+        "AIがあなたのアイデアを形にし、スマホから3Dプリンターで印刷できます",
+        "難しい専門知識なしで、3Dモデル作りから印刷までが簡単にできます",
+        "誰もがアイデアを形にできる、ものづくりの新しい時代がやってきます"
       ],
-      "highlight": "AIをうまく使うことで、仕事の質と速さが格段に上がり、働き方が大きく進化する"
+      "highlight": "AIがあなたのアイデアを、専門知識なしで3Dプリントしてくれるようになりました"
     }
   ],
-  "trending_keywords": []
+  "trending_keywords": [
+    "AIエージェント"
+  ]
 }
