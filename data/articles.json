@@ -1,62 +1,60 @@
 {
-  "updated_at": "2026-11-29 11:47",
+  "updated_at": "2026-11-30 12:08",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
-      "title_ja": "AIテスト自動化を作ったけれど、手作業に戻った話",
+      "title_ja": "AI自動テストを作ったのに、手動テストに戻った",
       "url": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
-      "likes": 105,
-      "comments": 121,
+      "likes": 106,
+      "comments": 127,
       "published_at": "2026-11-26",
       "lang": "en",
-      "score": 355.0,
+      "score": 368.0,
       "summary": [
-        "AIを使って仕事を自動化しても、完璧ではないことがあります。",
-        "手間を減らそうとAIを使っても、結局手動の方が良い場合も。",
-        "AIの活用は慎重に、人間とのバランスが大切だと分かります。"
+        "AIによる自動化には限界があることを伝える記事です。",
+        "全てをAIに任せるのではなく、人の目で確認する大切さが分かります。",
+        "AIを生活や仕事に取り入れる全ての人にとって、大切な考え方です。"
       ],
-      "highlight": "AIは便利ですが、人間の判断や手作業の重要性が再認識されました。"
+      "highlight": "AIが万能ではないと気づき、人の役割の重要性が再認識されました"
     },
     {
       "rank": 2,
       "source": "note",
-      "title": "作業！！コレだけ！",
-      "title_ja": "作業！！コレだけ！",
-      "url": "https://note.com/huge_peony9726/n/na0d1249b43df",
+      "title": "AI会社 運営記録 #15 AIに通知の確認を任せたら、6日間0回だった",
+      "title_ja": "AI会社 運営記録 #15 AIに通知の確認を任せたら、6日間0回だった",
+      "url": "https://note.com/burusupu/n/nbedfd0b74ae9",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-11-29",
+      "published_at": "2026-11-30",
       "lang": "ja",
-      "score": 78.0,
+      "score": 51.0,
       "summary": [
-        "AIが人の作業をほとんど肩代わりする",
-        "面倒な作業をAIが代わりにしてくれる",
-        "誰でも仕事が楽になり自由な時間が増える"
+        "AIに会社の通知チェックを任せた実験談です。",
+        "期待通りにAIが動かず、人の判断の重要性が浮き彫りに。",
+        "AI活用には工夫が必要だとわかる事例です。"
       ],
-      "highlight": "AIが面倒な作業を代わりに行うことで、人の手間が劇的に減った"
+      "highlight": "AIも万能ではないと分かり、賢く使うためのヒントが見つかりました。"
     },
     {
       "rank": 3,
       "source": "Zenn",
-      "title": "AIエージェントにモデリングからMakerWorld登録まで任せて、スマホから3Dプリントする",
-      "title_ja": "AIエージェントにモデリングからMakerWorld登録まで任せて、スマホから3Dプリントする",
-      "url": "https://zenn.dev/optimisuke/articles/muse-3dprint-makerworld",
-      "likes": 2,
+      "title": "AI 時代のオンボーディング",
+      "title_ja": "AI 時代のオンボーディング",
+      "url": "https://zenn.dev/kimuchan/articles/c2daa990d4a52f",
+      "likes": 10,
       "comments": 0,
-      "published_at": "2026-11-28",
+      "published_at": "2026-11-30",
       "lang": "ja",
-      "score": 38.0,
+      "score": 43.0,
       "summary": [
-        "AIがあなたのアイデアを形にし、スマホから3Dプリンターで印刷できます",
-        "難しい専門知識なしで、3Dモデル作りから印刷までが簡単にできます",
-        "誰もがアイデアを形にできる、ものづくりの新しい時代がやってきます"
+        "AIが広がる今、新しい人をスムーズに迎える方法を説明。",
+        "AIが教え役になり、早く仕事に慣れ、能力を発揮できる。",
+        "AIで、誰もが早く仕事に慣れ、活躍できる社会になる。"
       ],
-      "highlight": "AIがあなたのアイデアを、専門知識なしで3Dプリントしてくれるようになりました"
+      "highlight": "AIが個々に合わせてサポートし、誰もがすぐに活躍できるようになる"
     }
   ],
-  "trending_keywords": [
-    "AIエージェント"
-  ]
+  "trending_keywords": []
 }
