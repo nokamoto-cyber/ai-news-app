@@ -1,60 +1,62 @@
 {
-  "updated_at": "2026-11-30 12:08",
+  "updated_at": "2026-12-01 19:22",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
-      "title_ja": "AI自動テストを作ったのに、手動テストに戻った",
+      "title_ja": "AIテスト自動化を作ったが、手動テストに戻りました。",
       "url": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
-      "likes": 106,
-      "comments": 127,
+      "likes": 122,
+      "comments": 141,
       "published_at": "2026-11-26",
       "lang": "en",
-      "score": 368.0,
+      "score": 412.0,
       "summary": [
-        "AIによる自動化には限界があることを伝える記事です。",
-        "全てをAIに任せるのではなく、人の目で確認する大切さが分かります。",
-        "AIを生活や仕事に取り入れる全ての人にとって、大切な考え方です。"
+        "AIで自動テストの仕組みを作ったものの、結局人の手作業に戻った話",
+        "AIだけでは気づけない、細かな問題や違和感がまだあると分かりました",
+        "AIが進んでも、人の判断や感覚の価値は変わらないと教えてくれます"
       ],
-      "highlight": "AIが万能ではないと気づき、人の役割の重要性が再認識されました"
+      "highlight": "AIによる自動化が進んでも、人の目でしか気づけない大切なことがあると改めて分かりました"
     },
     {
       "rank": 2,
       "source": "note",
-      "title": "AI会社 運営記録 #15 AIに通知の確認を任せたら、6日間0回だった",
-      "title_ja": "AI会社 運営記録 #15 AIに通知の確認を任せたら、6日間0回だった",
-      "url": "https://note.com/burusupu/n/nbedfd0b74ae9",
+      "title": "【28卒】新卒年収710万円のGMO、選考でAIを使わせる理由。たった25分で経営課題を解決できるか？｜AI活用ワーク・本選考完全対策",
+      "title_ja": "【28卒】新卒年収710万円のGMO、選考でAIを使わせる理由。たった25分で経営課題を解決できるか？｜AI活用ワーク・本選考完全対策",
+      "url": "https://note.com/shukatsu_care/n/n3ede01f05113",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-11-30",
+      "published_at": "2026-12-01",
       "lang": "ja",
-      "score": 51.0,
+      "score": 190.0,
       "summary": [
-        "AIに会社の通知チェックを任せた実験談です。",
-        "期待通りにAIが動かず、人の判断の重要性が浮き彫りに。",
-        "AI活用には工夫が必要だとわかる事例です。"
+        "GMOがAI活用採用を開始。短時間で課題解決を試す。",
+        "AIを使いこなす能力が、就職でとても重要になった。",
+        "AIが仕事や就職活動で、さらに重要になってくる。"
       ],
-      "highlight": "AIも万能ではないと分かり、賢く使うためのヒントが見つかりました。"
+      "highlight": "AIを活用する力があれば、誰でも短時間で会社の課題を解決できるようになり、採用の仕方も大きく変わる。"
     },
     {
       "rank": 3,
       "source": "Zenn",
-      "title": "AI 時代のオンボーディング",
-      "title_ja": "AI 時代のオンボーディング",
-      "url": "https://zenn.dev/kimuchan/articles/c2daa990d4a52f",
-      "likes": 10,
-      "comments": 0,
-      "published_at": "2026-11-30",
+      "title": "AI時代のテスト品質をGoogle・Metaの論文と実験で検証する ─ Mutation Testingは本当に有効なのか？",
+      "title_ja": "AI時代のテスト品質をGoogle・Metaの論文と実験で検証する ─ Mutation Testingは本当に有効なのか？",
+      "url": "https://zenn.dev/sishikawa40/articles/8ff7c3f360a9ad",
+      "likes": 8,
+      "comments": 2,
+      "published_at": "2026-12-01",
       "lang": "ja",
-      "score": 43.0,
+      "score": 50.0,
       "summary": [
-        "AIが広がる今、新しい人をスムーズに迎える方法を説明。",
-        "AIが教え役になり、早く仕事に慣れ、能力を発揮できる。",
-        "AIで、誰もが早く仕事に慣れ、活躍できる社会になる。"
+        "AIプログラムの品質を確かめる研究を紹介。",
+        "GoogleとMetaが、あるテスト方法の効果を検証。",
+        "AIがより安全に使える未来につながる大切な研究。"
       ],
-      "highlight": "AIが個々に合わせてサポートし、誰もがすぐに活躍できるようになる"
+      "highlight": "AIのデキを測る方法が、本当に正しいのか検証されるようになった。"
     }
   ],
-  "trending_keywords": []
+  "trending_keywords": [
+    "Google"
+  ]
 }
