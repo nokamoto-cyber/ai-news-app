@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-12-01 19:22",
+  "updated_at": "2026-12-03 02:13",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
-      "title_ja": "AIテスト自動化を作ったが、手動テストに戻りました。",
+      "title_ja": "AIの自動テストを作るのをやめて、手動のテストに戻った話",
       "url": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
       "likes": 122,
-      "comments": 141,
+      "comments": 146,
       "published_at": "2026-11-26",
       "lang": "en",
-      "score": 412.0,
+      "score": 422.0,
       "summary": [
-        "AIで自動テストの仕組みを作ったものの、結局人の手作業に戻った話",
-        "AIだけでは気づけない、細かな問題や違和感がまだあると分かりました",
-        "AIが進んでも、人の判断や感覚の価値は変わらないと教えてくれます"
+        "AIにアプリの動作確認をすべて任せる仕組みを作った",
+        "しかしAIは思い込みが激しく結局は人間が確認する方が早かった",
+        "最新の技術を試すだけでなく実際の使いやすさが大切だと気づいた"
       ],
-      "highlight": "AIによる自動化が進んでも、人の目でしか気づけない大切なことがあると改めて分かりました"
+      "highlight": "便利な最新のAIを使ってみたけれど、やっぱり人間の目で確かめることの大切さに気づかされた"
     },
     {
       "rank": 2,
       "source": "note",
-      "title": "【28卒】新卒年収710万円のGMO、選考でAIを使わせる理由。たった25分で経営課題を解決できるか？｜AI活用ワーク・本選考完全対策",
-      "title_ja": "【28卒】新卒年収710万円のGMO、選考でAIを使わせる理由。たった25分で経営課題を解決できるか？｜AI活用ワーク・本選考完全対策",
-      "url": "https://note.com/shukatsu_care/n/n3ede01f05113",
+      "title": "【2026年12月最新】世界の生成AI性能ランキング ― 最も賢いAIはどれなのか？",
+      "title_ja": "世界のAI性能ランキング：一番頭のいいAIはどれ？",
+      "url": "https://note.com/potenitas/n/ne021acdb6ac3",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-01",
+      "published_at": "2026-12-02",
       "lang": "ja",
-      "score": 190.0,
+      "score": 387.0,
       "summary": [
-        "GMOがAI活用採用を開始。短時間で課題解決を試す。",
-        "AIを使いこなす能力が、就職でとても重要になった。",
-        "AIが仕事や就職活動で、さらに重要になってくる。"
+        "世界中のAIの中から一番賢いものを決める最新のランキングです。",
+        "人間のように複雑な問題が解ける最高のAIがひと目でわかります。",
+        "最新のAIがどこまで賢くなっているのかを知りたい人必見です。"
       ],
-      "highlight": "AIを活用する力があれば、誰でも短時間で会社の課題を解決できるようになり、採用の仕方も大きく変わる。"
+      "highlight": "世界で一番頭のいいAIを選んで便利に使えるようになった"
     },
     {
       "rank": 3,
       "source": "Zenn",
-      "title": "AI時代のテスト品質をGoogle・Metaの論文と実験で検証する ─ Mutation Testingは本当に有効なのか？",
-      "title_ja": "AI時代のテスト品質をGoogle・Metaの論文と実験で検証する ─ Mutation Testingは本当に有効なのか？",
-      "url": "https://zenn.dev/sishikawa40/articles/8ff7c3f360a9ad",
-      "likes": 8,
-      "comments": 2,
-      "published_at": "2026-12-01",
+      "title": "動かないコードと大量のドキュメント ―― AI駆動開発（AIDD）の落とし穴",
+      "title_ja": "AI駆動開発（AIDD）の落とし穴",
+      "url": "https://zenn.dev/kenkubo/articles/88546d9c319459",
+      "likes": 6,
+      "comments": 0,
+      "published_at": "2026-12-02",
       "lang": "ja",
-      "score": 50.0,
+      "score": 42.0,
       "summary": [
-        "AIプログラムの品質を確かめる研究を紹介。",
-        "GoogleとMetaが、あるテスト方法の効果を検証。",
-        "AIがより安全に使える未来につながる大切な研究。"
+        "AIに頼りすぎて動かないプログラムが増えている",
+        "大量の不正確な説明文書せいで作業が遅くなる",
+        "便利なAIの落とし穴に気をつける必要がある"
       ],
-      "highlight": "AIのデキを測る方法が、本当に正しいのか検証されるようになった。"
+      "highlight": "AIを使うとすぐ物を作れる反面、間違い探しに余計な時間がかかるようになった"
     }
   ],
   "trending_keywords": [
-    "Google"
+    "生成AI"
   ]
 }
