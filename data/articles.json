@@ -1,62 +1,65 @@
 {
-  "updated_at": "2026-12-03 02:13",
+  "updated_at": "2026-12-04 06:19",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
-      "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
-      "title_ja": "AIの自動テストを作るのをやめて、手動のテストに戻った話",
-      "url": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
-      "likes": 122,
-      "comments": 146,
-      "published_at": "2026-11-26",
+      "title": "What to do when users create multiple accounts to abuse your AI",
+      "title_ja": "AIの不正利用を防ぐ方法とは",
+      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
+      "likes": 74,
+      "comments": 110,
+      "published_at": "2026-11-30",
       "lang": "en",
-      "score": 422.0,
+      "score": 310.0,
       "summary": [
-        "AIにアプリの動作確認をすべて任せる仕組みを作った",
-        "しかしAIは思い込みが激しく結局は人間が確認する方が早かった",
-        "最新の技術を試すだけでなく実際の使いやすさが大切だと気づいた"
+        "AIサービスを悪用する人を防ぐ対策を解説している",
+        "同じ人が何度も偽のアカウントを作るのを防げる",
+        "安全で公平にAIサービスを使えるようになる"
       ],
-      "highlight": "便利な最新のAIを使ってみたけれど、やっぱり人間の目で確かめることの大切さに気づかされた"
+      "highlight": "悪質なユーザーからAIサービスを守れるようになった"
     },
     {
       "rank": 2,
       "source": "note",
-      "title": "【2026年12月最新】世界の生成AI性能ランキング ― 最も賢いAIはどれなのか？",
-      "title_ja": "世界のAI性能ランキング：一番頭のいいAIはどれ？",
-      "url": "https://note.com/potenitas/n/ne021acdb6ac3",
+      "title": "日本発の生成AI「Sakana AI」とは？ ChatGPTに続く注目のAIサービス",
+      "title_ja": "日本発の人工知能「Sakana AI」とは？ChatGPTに続く注目サービス",
+      "url": "https://note.com/takayuki_to/n/ncb002ed8e5e1",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-02",
+      "published_at": "2026-12-03",
       "lang": "ja",
-      "score": 387.0,
+      "score": 190.0,
       "summary": [
-        "世界中のAIの中から一番賢いものを決める最新のランキングです。",
-        "人間のように複雑な問題が解ける最高のAIがひと目でわかります。",
-        "最新のAIがどこまで賢くなっているのかを知りたい人必見です。"
+        "日本で作られた新しい高性能な人工知能です",
+        "動物を組み合わせるように賢いAIを作ることができます",
+        "私たちの生活や仕事を便利にする手助けをしてくれます"
       ],
-      "highlight": "世界で一番頭のいいAIを選んで便利に使えるようになった"
+      "highlight": "日本らしいアイデアで、誰でも使いやすいAIが作れるようになった"
     },
     {
       "rank": 3,
       "source": "Zenn",
-      "title": "動かないコードと大量のドキュメント ―― AI駆動開発（AIDD）の落とし穴",
-      "title_ja": "AI駆動開発（AIDD）の落とし穴",
-      "url": "https://zenn.dev/kenkubo/articles/88546d9c319459",
-      "likes": 6,
+      "title": "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
+      "title_ja": "AIの社員を作って仕事を手伝ってもらう方法",
+      "url": "https://zenn.dev/tsukaby/articles/f8ca28fa05885f",
+      "likes": 12,
       "comments": 0,
-      "published_at": "2026-12-02",
+      "published_at": "2026-12-03",
       "lang": "ja",
-      "score": 42.0,
+      "score": 50.0,
       "summary": [
-        "AIに頼りすぎて動かないプログラムが増えている",
-        "大量の不正確な説明文書せいで作業が遅くなる",
-        "便利なAIの落とし穴に気をつける必要がある"
+        "会社の面倒な仕事をAIのロボットに任せる話",
+        "自分専属のロボットが雑用を片付けてくれる",
+        "働く人の負担が減って仕事がぐっと楽になる"
       ],
-      "highlight": "AIを使うとすぐ物を作れる反面、間違い探しに余計な時間がかかるようになった"
+      "highlight": "誰でも自分専用のAI社員を作って仕事を手伝わせることができるようになった"
     }
   ],
   "trending_keywords": [
-    "生成AI"
+    "ChatGPT",
+    "GPT",
+    "生成AI",
+    "Claude"
   ]
 }
