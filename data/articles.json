@@ -1,65 +1,62 @@
 {
-  "updated_at": "2026-12-04 06:19",
+  "updated_at": "2026-12-04 19:55",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "What to do when users create multiple accounts to abuse your AI",
-      "title_ja": "AIの不正利用を防ぐ方法とは",
+      "title_ja": "AIをずるく使う人を防ぐ方法とは？",
       "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
-      "likes": 74,
-      "comments": 110,
+      "likes": 86,
+      "comments": 114,
       "published_at": "2026-11-30",
       "lang": "en",
-      "score": 310.0,
+      "score": 330.0,
       "summary": [
-        "AIサービスを悪用する人を防ぐ対策を解説している",
-        "同じ人が何度も偽のアカウントを作るのを防げる",
-        "安全で公平にAIサービスを使えるようになる"
+        "同じ人が何度もAIに登録して悪さをする問題の解説",
+        "ルール破りを防いでみんなが公平に使える対策を紹介",
+        "安全で便利なAIサービスを安心して使えるようになる"
       ],
-      "highlight": "悪質なユーザーからAIサービスを守れるようになった"
+      "highlight": "不正な利用を防いで誰もが公平にAIを使えるようになる"
     },
     {
       "rank": 2,
       "source": "note",
-      "title": "日本発の生成AI「Sakana AI」とは？ ChatGPTに続く注目のAIサービス",
-      "title_ja": "日本発の人工知能「Sakana AI」とは？ChatGPTに続く注目サービス",
-      "url": "https://note.com/takayuki_to/n/ncb002ed8e5e1",
+      "title": "富士通「Kozuchi PHOTON」発表｜既存LLMを変換して推論約10倍、国産35Bモデルと「外部AIに渡さない」使い分けの中身",
+      "title_ja": "富士通が発表したAIの新技術、何がすごい？",
+      "url": "https://note.com/ai_moneylab119/n/n050675492973",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-03",
+      "published_at": "2026-12-04",
       "lang": "ja",
-      "score": 190.0,
+      "score": 51.0,
       "summary": [
-        "日本で作られた新しい高性能な人工知能です",
-        "動物を組み合わせるように賢いAIを作ることができます",
-        "私たちの生活や仕事を便利にする手助けをしてくれます"
+        "富士通がAIの動きを速くする新しい技術を発表しました",
+        "今のAIを作り変えて、今までの約10倍の速さで答えを出せます",
+        "会社の秘密を守りながら、安全にAIを使いたい人に関係します"
       ],
-      "highlight": "日本らしいアイデアで、誰でも使いやすいAIが作れるようになった"
+      "highlight": "AIの答えが出るスピードが今までの約10倍になった"
     },
     {
       "rank": 3,
       "source": "Zenn",
-      "title": "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
-      "title_ja": "AIの社員を作って仕事を手伝ってもらう方法",
-      "url": "https://zenn.dev/tsukaby/articles/f8ca28fa05885f",
-      "likes": 12,
-      "comments": 0,
-      "published_at": "2026-12-03",
+      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
+      "title_ja": "AI時代のウェブサイト作りとテストの新しい方法",
+      "url": "https://zenn.dev/isosea/articles/frontend-replace-ai-test-design",
+      "likes": 14,
+      "comments": 1,
+      "published_at": "2026-12-04",
       "lang": "ja",
-      "score": 50.0,
+      "score": 49.0,
       "summary": [
-        "会社の面倒な仕事をAIのロボットに任せる話",
-        "自分専属のロボットが雑用を片付けてくれる",
-        "働く人の負担が減って仕事がぐっと楽になる"
+        "ウェブを作り直すときの失敗から新しいテスト法を学ぶ",
+        "AIの力を借りて効率よく間違いを防ぐ仕組みが作れる",
+        "便利で安全なデジタルサービスを早く使えるようになる"
       ],
-      "highlight": "誰でも自分専用のAI社員を作って仕事を手伝わせることができるようになった"
+      "highlight": "AIを使うことで誰でも簡単に安全なシステムを作れるようになった"
     }
   ],
   "trending_keywords": [
-    "ChatGPT",
-    "GPT",
-    "生成AI",
-    "Claude"
+    "LLM"
   ]
 }
