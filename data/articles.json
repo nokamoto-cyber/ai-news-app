@@ -1,62 +1,60 @@
 {
-  "updated_at": "2026-12-04 19:55",
+  "updated_at": "2026-12-05 12:19",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "What to do when users create multiple accounts to abuse your AI",
-      "title_ja": "AIをずるく使う人を防ぐ方法とは？",
+      "title_ja": "AIを悪いことに使われないようにする方法",
       "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
-      "likes": 86,
-      "comments": 114,
+      "likes": 99,
+      "comments": 144,
       "published_at": "2026-11-30",
       "lang": "en",
-      "score": 330.0,
+      "score": 403.0,
       "summary": [
-        "同じ人が何度もAIに登録して悪さをする問題の解説",
-        "ルール破りを防いでみんなが公平に使える対策を紹介",
-        "安全で便利なAIサービスを安心して使えるようになる"
+        "一人の人がずるをして何個もアカウントを作る問題",
+        "同じ人が何度もAIを無料や不正に使うのを防ぐ仕組み",
+        "ルールを守ってみんなが公平にAIを使えるようになる"
       ],
-      "highlight": "不正な利用を防いで誰もが公平にAIを使えるようになる"
+      "highlight": "ずるをする人を防いでみんなが安全にAIを使えるようになった"
     },
     {
       "rank": 2,
       "source": "note",
-      "title": "富士通「Kozuchi PHOTON」発表｜既存LLMを変換して推論約10倍、国産35Bモデルと「外部AIに渡さない」使い分けの中身",
-      "title_ja": "富士通が発表したAIの新技術、何がすごい？",
-      "url": "https://note.com/ai_moneylab119/n/n050675492973",
+      "title": "廃課金夢女子、ついに開発側に回る。｜番外編：物語展開代理人AI vs 社会法則代表ユーザー",
+      "title_ja": "廃課金夢女子、ついに開発側に回る。｜番外編：物語展開代理人AI vs 社会法則代表ユーザー",
+      "url": "https://note.com/clever_serval545/n/n571cd99330ec",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-04",
+      "published_at": "2026-12-05",
       "lang": "ja",
-      "score": 51.0,
+      "score": 126.0,
       "summary": [
-        "富士通がAIの動きを速くする新しい技術を発表しました",
-        "今のAIを作り変えて、今までの約10倍の速さで答えを出せます",
-        "会社の秘密を守りながら、安全にAIを使いたい人に関係します"
+        "推し活にお金を惜しまないファンがAI開発に挑戦した",
+        "AIが勝手におかしな物語を進めるのを直す技術を紹介",
+        "オタクの夢をかなえる新しいAIの使い方がわかる"
       ],
-      "highlight": "AIの答えが出るスピードが今までの約10倍になった"
+      "highlight": "自分の好きなキャラクターと納得のいく物語をAIで作れるようになった"
     },
     {
       "rank": 3,
       "source": "Zenn",
-      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
-      "title_ja": "AI時代のウェブサイト作りとテストの新しい方法",
-      "url": "https://zenn.dev/isosea/articles/frontend-replace-ai-test-design",
-      "likes": 14,
-      "comments": 1,
+      "title": "このAI時代に「作る」ということについて考える",
+      "title_ja": "AI時代における「ものづくり」のあり方について考える",
+      "url": "https://zenn.dev/sota_chambers/articles/building-in-the-ai-era",
+      "likes": 13,
+      "comments": 0,
       "published_at": "2026-12-04",
       "lang": "ja",
-      "score": 49.0,
+      "score": 46.0,
       "summary": [
-        "ウェブを作り直すときの失敗から新しいテスト法を学ぶ",
-        "AIの力を借りて効率よく間違いを防ぐ仕組みが作れる",
-        "便利で安全なデジタルサービスを早く使えるようになる"
+        "AIの進化で誰でも簡単にものが作れるようになった",
+        "専門知識がなくてもアイデアを形にできる時代が来た",
+        "これからは新しい発想を持つすべての人に関係する"
       ],
-      "highlight": "AIを使うことで誰でも簡単に安全なシステムを作れるようになった"
+      "highlight": "専門知識がなくても誰もが簡単にアイデアを形にできるようになった"
     }
   ],
-  "trending_keywords": [
-    "LLM"
-  ]
+  "trending_keywords": []
 }
