@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-12-05 12:19",
+  "updated_at": "2026-12-06 11:57",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "What to do when users create multiple accounts to abuse your AI",
-      "title_ja": "AIを悪いことに使われないようにする方法",
+      "title_ja": "AIをズルして何個も使おうとする人への対策",
       "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
-      "likes": 99,
-      "comments": 144,
+      "likes": 110,
+      "comments": 158,
       "published_at": "2026-11-30",
       "lang": "en",
-      "score": 403.0,
+      "score": 442.0,
       "summary": [
-        "一人の人がずるをして何個もアカウントを作る問題",
-        "同じ人が何度もAIを無料や不正に使うのを防ぐ仕組み",
-        "ルールを守ってみんなが公平にAIを使えるようになる"
+        "無料のAIを何度も使おうとする不正を防ぐ方法",
+        "人間だと見破る仕組みや電話番号の確認を使う",
+        "無料でAIを使いたい全ての人に関係する話"
       ],
-      "highlight": "ずるをする人を防いでみんなが安全にAIを使えるようになった"
+      "highlight": "AIの不正利用を防いでみんなが公平に使えるようになった"
     },
     {
       "rank": 2,
       "source": "note",
-      "title": "廃課金夢女子、ついに開発側に回る。｜番外編：物語展開代理人AI vs 社会法則代表ユーザー",
-      "title_ja": "廃課金夢女子、ついに開発側に回る。｜番外編：物語展開代理人AI vs 社会法則代表ユーザー",
-      "url": "https://note.com/clever_serval545/n/n571cd99330ec",
+      "title": "探究ネコの週刊AIニュース｜AIの能力をどう測り、どう管理するのか（2026年12月6日号）",
+      "title_ja": "AIの能力をどう測り、どう管理するのか",
+      "url": "https://note.com/space_cat802/n/n068804a3f354",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-05",
+      "published_at": "2026-12-06",
       "lang": "ja",
-      "score": 126.0,
+      "score": 57.0,
       "summary": [
-        "推し活にお金を惜しまないファンがAI開発に挑戦した",
-        "AIが勝手におかしな物語を進めるのを直す技術を紹介",
-        "オタクの夢をかなえる新しいAIの使い方がわかる"
+        "AIの頭の良さを正しくテストする方法を解説しています",
+        "進化するAIを人間が安全に管理する仕組みが分かります",
+        "これからのAIと安全に付き合いたい人全員に関係します"
       ],
-      "highlight": "自分の好きなキャラクターと納得のいく物語をAIで作れるようになった"
+      "highlight": "人間よりも賢くなるかもしれないAIを安全にコントロールする方法がわかるようになった"
     },
     {
       "rank": 3,
       "source": "Zenn",
-      "title": "このAI時代に「作る」ということについて考える",
-      "title_ja": "AI時代における「ものづくり」のあり方について考える",
-      "url": "https://zenn.dev/sota_chambers/articles/building-in-the-ai-era",
-      "likes": 13,
-      "comments": 0,
-      "published_at": "2026-12-04",
+      "title": "今年AIにいちばん言ったセリフ、たぶん「敵対的検証して」",
+      "title_ja": "今年AIにいちばん言ったセリフ、たぶん「敵対的検証して」",
+      "url": "https://zenn.dev/ooba_sdb/articles/ooba-blog-010",
+      "likes": 6,
+      "comments": 1,
+      "published_at": "2026-12-05",
       "lang": "ja",
-      "score": 46.0,
+      "score": 41.0,
       "summary": [
-        "AIの進化で誰でも簡単にものが作れるようになった",
-        "専門知識がなくてもアイデアを形にできる時代が来た",
-        "これからは新しい発想を持つすべての人に関係する"
+        "AIに間違いがないか厳しくチェックさせる方法",
+        "自分で気づけない弱点やミスをAIが探してくれる",
+        "仕事や勉強でAIの答えをより信用できるようになる"
       ],
-      "highlight": "専門知識がなくても誰もが簡単にアイデアを形にできるようになった"
+      "highlight": "AIの意見を別のAIに厳しくチェックさせて正しい答えだけを引き出せるようになった"
     }
   ],
   "trending_keywords": []
