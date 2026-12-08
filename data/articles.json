@@ -1,63 +1,62 @@
 {
-  "updated_at": "2026-12-07 11:59",
+  "updated_at": "2026-12-08 16:24",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
-      "title": "What to do when users create multiple accounts to abuse your AI",
-      "title_ja": "AIを不正に何度も使おうとする人への対策方法",
-      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
-      "likes": 111,
-      "comments": 162,
-      "published_at": "2026-11-30",
+      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+      "title_ja": "お金を払わずに無料のAIでプログラミングを自動化する方法",
+      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+      "likes": 126,
+      "comments": 138,
+      "published_at": "2026-12-04",
       "lang": "en",
-      "score": 451.0,
+      "score": 416.0,
       "summary": [
-        "一人の人がずるをして何個もアカウントを作る問題",
-        "同じ人が使っていると見抜いて不正を防ぐ仕組み",
-        "無料のAIサービスをみんなが公平に使える未来へ"
+        "有料のAIプログラミングを無料のAIで代用した話",
+        "無料でパソコンにお願いして自動でコードを作れる",
+        "お金をかけずにAIでプログラミングしたい人向け"
       ],
-      "highlight": "ずるをする人を見抜いてAIサービスをみんなが公平に使えるようになった"
+      "highlight": "高いお金を払わなくても最新のAIが無料で使えるようになった"
     },
     {
       "rank": 2,
-      "source": "note",
-      "title": "#015｜ChatGPTがあなたの代わりに働く？新機能「Dots」で変わる仕事と暮らし",
-      "title_ja": "ChatGPTがあなたの代わりに働く？新機能「Dots」で変わる仕事と暮らし",
-      "url": "https://note.com/pickles_lab/n/n944cabb95c28",
-      "likes": 0,
+      "source": "Zenn",
+      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+      "title_ja": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+      "likes": 55,
       "comments": 0,
       "published_at": "2026-12-07",
       "lang": "ja",
-      "score": 208.0,
+      "score": 93.0,
       "summary": [
-        "AIがあなたの代わりに面倒な仕事をこなしてくれます",
-        "新機能によってパソコン作業が自動で進むようになります",
-        "仕事がぐっと楽になり私たちの日常の過ごし方が変わります"
+        "個人で作ったプログラムがAIの有名論文に採用された",
+        "世界中で自分の作った便利な仕組みが使われる驚き",
+        "誰もが作った小さなものでも世界を変える時代に"
       ],
-      "highlight": "AIが自動で仕事をしてくれるので自分の自由な時間が増える"
+      "highlight": "個人の小さなアイデアが世界の最先端のAI研究を支える力になった"
     },
     {
       "rank": 3,
-      "source": "Zenn",
-      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
-      "title_ja": "AI時代のホームページ作りとテストのしかた",
-      "url": "https://zenn.dev/isosea/articles/frontend-replace-ai-test-design",
-      "likes": 34,
-      "comments": 1,
-      "published_at": "2026-12-04",
+      "source": "note",
+      "title": "【5日目】現代の和歌",
+      "title_ja": "現代の和歌",
+      "url": "https://note.com/clean_zebra745/n/n00cbcaa04238",
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-08",
       "lang": "ja",
-      "score": 44.0,
+      "score": 72.0,
       "summary": [
-        "古いホームページを作り直すときの失敗談と対策",
-        "人工知能の助けを借りて間違いをすぐ見つける方法",
-        "インターネットを使うすべての人に役立つ技術の話"
+        "AIが昔の和歌のように言葉を美しく組み立てる",
+        "誰でも簡単に素敵なポエムや短歌を作れる",
+        "言葉を楽しむすべての人に新しい感動を届ける"
       ],
-      "highlight": "人工知能の力を借りてホームページの直しがもっと正確にできるようになった"
+      "highlight": "AIと一緒に誰でも美しい言葉や短歌が作れるようになった"
     }
   ],
   "trending_keywords": [
-    "ChatGPT",
-    "GPT"
+    "OpenAI"
   ]
 }
