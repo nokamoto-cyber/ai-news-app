@@ -1,62 +1,64 @@
 {
-  "updated_at": "2026-12-08 16:24",
+  "updated_at": "2026-12-09 15:23",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
-      "title_ja": "お金を払わずに無料のAIでプログラミングを自動化する方法",
+      "title_ja": "有料のAIプログラミングを無料で使う裏ワザを作った話",
       "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-      "likes": 126,
-      "comments": 138,
+      "likes": 135,
+      "comments": 147,
       "published_at": "2026-12-04",
       "lang": "en",
-      "score": 416.0,
+      "score": 443.0,
       "summary": [
-        "有料のAIプログラミングを無料のAIで代用した話",
-        "無料でパソコンにお願いして自動でコードを作れる",
-        "お金をかけずにAIでプログラミングしたい人向け"
+        "お金がかかるAIアシスタントを無料のチャットで代用した",
+        "画面の右側にAIを呼び出してプログラミングを手伝わせる",
+        "お金をかけずにプログラミングを効率化したい人向け"
       ],
-      "highlight": "高いお金を払わなくても最新のAIが無料で使えるようになった"
+      "highlight": "お金を払わずに最新のAIをプログラミングの相棒にできるようになった"
     },
     {
       "rank": 2,
       "source": "Zenn",
       "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
-      "title_ja": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+      "title_ja": "個人で作ったプログラムが有名なAIの研究で使われていた話",
       "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "likes": 55,
+      "likes": 114,
       "comments": 0,
       "published_at": "2026-12-07",
       "lang": "ja",
-      "score": 93.0,
+      "score": 137.0,
       "summary": [
-        "個人で作ったプログラムがAIの有名論文に採用された",
-        "世界中で自分の作った便利な仕組みが使われる驚き",
-        "誰もが作った小さなものでも世界を変える時代に"
+        "個人で作った無料のプログラムがすごい研究に選ばれた",
+        "世界中で使われるAIの進化に個人のアイデアが役立った",
+        "誰でも作ったものが世界を変えるチャンスがある時代になった"
       ],
-      "highlight": "個人の小さなアイデアが世界の最先端のAI研究を支える力になった"
+      "highlight": "個人の小さなアイデアでも世界的なAI開発に貢献できるようになった"
     },
     {
       "rank": 3,
       "source": "note",
-      "title": "【5日目】現代の和歌",
-      "title_ja": "現代の和歌",
-      "url": "https://note.com/clean_zebra745/n/n00cbcaa04238",
+      "title": "仕事で使えるChatGPTプロンプト10選｜コピペするだけで作業効率アップ！",
+      "title_ja": "仕事で使えるChatGPTプロンプト10選｜コピペするだけで作業効率アップ！",
+      "url": "https://note.com/rich_llama1856/n/n522b88a9bc6f",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-08",
+      "published_at": "2026-12-09",
       "lang": "ja",
-      "score": 72.0,
+      "score": 48.0,
       "summary": [
-        "AIが昔の和歌のように言葉を美しく組み立てる",
-        "誰でも簡単に素敵なポエムや短歌を作れる",
-        "言葉を楽しむすべての人に新しい感動を届ける"
+        "AIにうまく指示を出すための便利な文章の型を10個紹介しています。",
+        "そのままコピーして使うだけで、面倒な仕事があっという間に終わります。",
+        "パソコン作業をラクにしたいすべての人にとって役立つ内容です。"
       ],
-      "highlight": "AIと一緒に誰でも美しい言葉や短歌が作れるようになった"
+      "highlight": "難しい知識がなくても、コピペするだけで誰でも簡単にAIを仕事の相棒として使いこなせるようになった"
     }
   ],
   "trending_keywords": [
-    "OpenAI"
+    "OpenAI",
+    "ChatGPT",
+    "GPT"
   ]
 }
