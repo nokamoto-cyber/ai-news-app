@@ -1,64 +1,62 @@
 {
-  "updated_at": "2026-12-09 15:23",
+  "updated_at": "2026-12-10 19:08",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
-      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
-      "title_ja": "有料のAIプログラミングを無料で使う裏ワザを作った話",
-      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-      "likes": 135,
-      "comments": 147,
-      "published_at": "2026-12-04",
+      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+      "title_ja": "2026年、プログラミングの仕事はAIでどう変わるのか？",
+      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+      "likes": 138,
+      "comments": 164,
+      "published_at": "2026-12-08",
       "lang": "en",
-      "score": 443.0,
+      "score": 474.0,
       "summary": [
-        "お金がかかるAIアシスタントを無料のチャットで代用した",
-        "画面の右側にAIを呼び出してプログラミングを手伝わせる",
-        "お金をかけずにプログラミングを効率化したい人向け"
+        "プログラミングの多くをAIが自動で作る時代になった",
+        "人間は細かい作業から解放されアイデアを形にしやすくなった",
+        "ITの知識がない人でも簡単にアプリが作れる未来が近づいている"
       ],
-      "highlight": "お金を払わずに最新のAIをプログラミングの相棒にできるようになった"
+      "highlight": "専門知識がなくても誰もが自由にアプリを作れるようになった"
     },
     {
       "rank": 2,
       "source": "Zenn",
       "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
-      "title_ja": "個人で作ったプログラムが有名なAIの研究で使われていた話",
+      "title_ja": "個人で作ったプログラムが、知らないうちにOpenAIの論文で使われていた話",
       "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "likes": 114,
+      "likes": 136,
       "comments": 0,
       "published_at": "2026-12-07",
       "lang": "ja",
-      "score": 137.0,
+      "score": 149.0,
       "summary": [
-        "個人で作った無料のプログラムがすごい研究に選ばれた",
-        "世界中で使われるAIの進化に個人のアイデアが役立った",
-        "誰でも作ったものが世界を変えるチャンスがある時代になった"
+        "個人で作った無料のプログラムが世界的なAIの論文に採用された",
+        "有名企業のすごい研究者にも自分の作ったものが認められた",
+        "誰でも作ったものが世界中で使われるチャンスがある"
       ],
-      "highlight": "個人の小さなアイデアでも世界的なAI開発に貢献できるようになった"
+      "highlight": "個人で作った小さな作品が世界的な大発見の役に立つようになった"
     },
     {
       "rank": 3,
       "source": "note",
-      "title": "仕事で使えるChatGPTプロンプト10選｜コピペするだけで作業効率アップ！",
-      "title_ja": "仕事で使えるChatGPTプロンプト10選｜コピペするだけで作業効率アップ！",
-      "url": "https://note.com/rich_llama1856/n/n522b88a9bc6f",
+      "title": "仕事でAIを使う人の年末点検表：共有リンク・連携アプリ・履歴",
+      "title_ja": "仕事でAIを使う人の年末点検表：共有リンク・連携アプリ・履歴",
+      "url": "https://note.com/fukabori_lab/n/n9b2f1aea1f2d",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-09",
+      "published_at": "2026-12-10",
       "lang": "ja",
-      "score": 48.0,
+      "score": 54.0,
       "summary": [
-        "AIにうまく指示を出すための便利な文章の型を10個紹介しています。",
-        "そのままコピーして使うだけで、面倒な仕事があっという間に終わります。",
-        "パソコン作業をラクにしたいすべての人にとって役立つ内容です。"
+        "今年使ったAIの安全性を年末にチェックする",
+        "他人に見られないよう設定や履歴を整理する",
+        "安心して仕事でAIを使い続けるために大切"
       ],
-      "highlight": "難しい知識がなくても、コピペするだけで誰でも簡単にAIを仕事の相棒として使いこなせるようになった"
+      "highlight": "AIに預けた自分の情報ややり取りを安全に片付けられるようになった"
     }
   ],
   "trending_keywords": [
-    "OpenAI",
-    "ChatGPT",
-    "GPT"
+    "OpenAI"
   ]
 }
