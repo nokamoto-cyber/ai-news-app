@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-12-10 19:08",
+  "updated_at": "2026-12-11 20:22",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
-      "title_ja": "2026年、プログラミングの仕事はAIでどう変わるのか？",
+      "title_ja": "AIがプログラムを作ってくれる時代：2026年の開発現場",
       "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
-      "likes": 138,
-      "comments": 164,
+      "likes": 154,
+      "comments": 211,
       "published_at": "2026-12-08",
       "lang": "en",
-      "score": 474.0,
+      "score": 584.0,
       "summary": [
-        "プログラミングの多くをAIが自動で作る時代になった",
-        "人間は細かい作業から解放されアイデアを形にしやすくなった",
-        "ITの知識がない人でも簡単にアプリが作れる未来が近づいている"
+        "プログラミングの大部分をAIが書く未来が到来",
+        "人間は細かな作業から解放されアイデアに集中",
+        "ITが苦手な人でも簡単にアプリを作れる時代へ"
       ],
-      "highlight": "専門知識がなくても誰もが自由にアプリを作れるようになった"
+      "highlight": "誰もがアイデアをすぐに形にできるようになった"
     },
     {
       "rank": 2,
       "source": "Zenn",
       "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
-      "title_ja": "個人で作ったプログラムが、知らないうちにOpenAIの論文で使われていた話",
+      "title_ja": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
       "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "likes": 136,
+      "likes": 152,
       "comments": 0,
       "published_at": "2026-12-07",
       "lang": "ja",
-      "score": 149.0,
+      "score": 165.0,
       "summary": [
-        "個人で作った無料のプログラムが世界的なAIの論文に採用された",
-        "有名企業のすごい研究者にも自分の作ったものが認められた",
-        "誰でも作ったものが世界中で使われるチャンスがある"
+        "個人で作ったプログラムが世界のOpenAIで使われた",
+        "世界中で使われる便利な道具を個人でも作れる",
+        "インターネットの世界では誰にでもチャンスがある"
       ],
-      "highlight": "個人で作った小さな作品が世界的な大発見の役に立つようになった"
+      "highlight": "個人で作った小さなプログラムが、世界のAI研究を陰で支える大活躍をした"
     },
     {
       "rank": 3,
       "source": "note",
-      "title": "仕事でAIを使う人の年末点検表：共有リンク・連携アプリ・履歴",
-      "title_ja": "仕事でAIを使う人の年末点検表：共有リンク・連携アプリ・履歴",
-      "url": "https://note.com/fukabori_lab/n/n9b2f1aea1f2d",
+      "title": "漏れた鍵でAIを使われ数百万円請求　自社AIが攻撃に加担する確認方法",
+      "title_ja": "AIのパスワード泥棒に注意！数百万円の請求を防ぐ方法",
+      "url": "https://note.com/deep_dog2287/n/nce5dca00d3cc",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-10",
+      "published_at": "2026-12-11",
       "lang": "ja",
       "score": 54.0,
       "summary": [
-        "今年使ったAIの安全性を年末にチェックする",
-        "他人に見られないよう設定や履歴を整理する",
-        "安心して仕事でAIを使い続けるために大切"
+        "AIを使うための合言葉が盗まれ悪用される事件が発生",
+        "自分のAIが知らないうちにサイバー攻撃の道具にされる危険",
+        "安全対策を確認して高額な請求や被害を防ぐことができる"
       ],
-      "highlight": "AIに預けた自分の情報ややり取りを安全に片付けられるようになった"
+      "highlight": "AIの安全な使い方を知ることで予期せぬ大金を請求されるのを防げるようになる"
     }
   ],
   "trending_keywords": [
