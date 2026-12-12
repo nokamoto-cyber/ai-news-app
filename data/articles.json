@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-12-11 20:22",
+  "updated_at": "2026-12-12 20:42",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
-      "title_ja": "AIがプログラムを作ってくれる時代：2026年の開発現場",
+      "title_ja": "AIが書いたコードはどれくらい？2026年の開発現場のリアル",
       "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
-      "likes": 154,
-      "comments": 211,
+      "likes": 174,
+      "comments": 249,
       "published_at": "2026-12-08",
       "lang": "en",
-      "score": 584.0,
+      "score": 680.0,
       "summary": [
-        "プログラミングの大部分をAIが書く未来が到来",
-        "人間は細かな作業から解放されアイデアに集中",
-        "ITが苦手な人でも簡単にアプリを作れる時代へ"
+        "プログラミングの大部分をAIが書く時代になりました",
+        "誰でも簡単にアプリやシステムを作れるようになります",
+        "すべての働く人の仕事の進め方が大きく変わります"
       ],
-      "highlight": "誰もがアイデアをすぐに形にできるようになった"
+      "highlight": "専門知識がなくても、AIと会話するだけで誰もがアプリを作れるようになった"
     },
     {
       "rank": 2,
-      "source": "Zenn",
-      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
-      "title_ja": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
-      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "likes": 152,
+      "source": "note",
+      "title": "59GBの大型AIでは苦戦した小説監査。21GBの国産AIが全問正解した話。【ローカルAI研究日誌 Vol.1】",
+      "title_ja": "59GBの大型AIでは苦戦した小説監査。21GBの国産AIが全問正解した話。【ローカルAI研究日誌 Vol.1】",
+      "url": "https://note.com/roges_studio/n/n7929f2bec82c",
+      "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-07",
+      "published_at": "2026-12-12",
       "lang": "ja",
-      "score": 165.0,
+      "score": 201.0,
       "summary": [
-        "個人で作ったプログラムが世界のOpenAIで使われた",
-        "世界中で使われる便利な道具を個人でも作れる",
-        "インターネットの世界では誰にでもチャンスがある"
+        "体の大きい外国製AIより小さな国産AIが優れた",
+        "日本語の細かいニュアンスを正しく理解できる",
+        "パソコンで小説を書く人がもっと便利に使える"
       ],
-      "highlight": "個人で作った小さなプログラムが、世界のAI研究を陰で支える大活躍をした"
+      "highlight": "日本語が得意な小型のAIで創作活動がもっと快適になる"
     },
     {
       "rank": 3,
-      "source": "note",
-      "title": "漏れた鍵でAIを使われ数百万円請求　自社AIが攻撃に加担する確認方法",
-      "title_ja": "AIのパスワード泥棒に注意！数百万円の請求を防ぐ方法",
-      "url": "https://note.com/deep_dog2287/n/nce5dca00d3cc",
-      "likes": 0,
+      "source": "Zenn",
+      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+      "title_ja": "自分が作った無料のソフトが、有名AI企業の研究に使われていた話",
+      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+      "likes": 158,
       "comments": 0,
-      "published_at": "2026-12-11",
+      "published_at": "2026-12-07",
       "lang": "ja",
-      "score": 54.0,
+      "score": 171.0,
       "summary": [
-        "AIを使うための合言葉が盗まれ悪用される事件が発生",
-        "自分のAIが知らないうちにサイバー攻撃の道具にされる危険",
-        "安全対策を確認して高額な請求や被害を防ぐことができる"
+        "個人で作ったプログラムが世界的なAI研究に役立った",
+        "誰でも無料で公開した成果が大きな組織の目に留まる",
+        "ネットの世界では個人の努力が世界中で花開くことがある"
       ],
-      "highlight": "AIの安全な使い方を知ることで予期せぬ大金を請求されるのを防げるようになる"
+      "highlight": "自分が作った小さなプログラムが世界的な最先端のAI研究に役立つようになった"
     }
   ],
   "trending_keywords": [
