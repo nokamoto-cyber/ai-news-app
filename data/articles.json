@@ -1,62 +1,60 @@
 {
-  "updated_at": "2026-12-13 18:25",
+  "updated_at": "2026-12-14 18:50",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
-      "title_ja": "AIでプログラミングはどう変わった？開発者たちの本音",
+      "title_ja": "AIがプログラムを作ってくれる時代の変化",
       "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
-      "likes": 185,
-      "comments": 258,
+      "likes": 189,
+      "comments": 285,
       "published_at": "2026-12-08",
       "lang": "en",
-      "score": 709.0,
+      "score": 767.0,
       "summary": [
-        "プログラミングの仕事の多くをAIが自動で作る時代になりました",
-        "面倒な作業がAIのおかげで驚くほど速く終わるようになりました",
-        "専門知識がなくても誰もが簡単にアプリを作れる未来が来ています"
+        "プロの仕事の半分以上をAIが代わって行う未来",
+        "面倒な作業が消えて新しいアイデアに集中できる",
+        "専門知識がなくてもアプリが作れる時代になる"
       ],
-      "highlight": "専門知識がなくても誰もが簡単にアプリを作れるようになった"
+      "highlight": "誰でも簡単に思い通りのアプリを作れるようになった"
     },
     {
       "rank": 2,
       "source": "Zenn",
-      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
-      "title_ja": "自分が作った無料のプログラムが、有名AI企業の論文で使われていた話",
-      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "likes": 159,
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "title_ja": "AIを使ったプログラム作りで大失敗しやすくなる問題",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "likes": 183,
       "comments": 0,
-      "published_at": "2026-12-07",
+      "published_at": "2026-12-11",
       "lang": "ja",
-      "score": 172.0,
+      "score": 191.0,
       "summary": [
-        "個人で作った無料の便利ツールがすごいAIの研究で使われていた",
-        "世界中で使われるAIを作るのに一般の人の発明が役立っている",
-        "ネットで公開した自分の作品がいつか世界中で使われるかもしれない"
+        "AIにすべてお任せしてアプリを作ると後から大変なことになる",
+        "予測できないミスが重なって直すのがすごく難しくなってしまう",
+        "自分で確認する目が持てないとプログラマーの仕事が危険になる"
       ],
-      "highlight": "個人の小さなアイデアが世界のAIの進化を支えるようになった"
+      "highlight": "AIに丸投げしてものづくりをすると後から直せなくなるトラブルが増える"
     },
     {
       "rank": 3,
       "source": "note",
-      "title": "AIに事業を任せて20日目。収益0円のAIが、新たな収益事業を見つけた。｜AI副業実証実験 DAY 020",
-      "title_ja": "AIに事業を任せて20日目。収益0円のAIが、新たな収益事業を見つけた。",
-      "url": "https://note.com/aibusinesslab_jp/n/nccf709b188e1",
+      "title": "【2026年12月14日】AIに仕事を任せる時代が始まる｜自律型AIが変えるビジネスと新たな収益機会",
+      "title_ja": "AIに仕事を任せる時代が始まる｜自律型AIが変えるビジネスと新たな収益機会",
+      "url": "https://note.com/tt_ap/n/n442b6480ee2e",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-13",
+      "published_at": "2026-12-14",
       "lang": "ja",
-      "score": 48.0,
+      "score": 137.0,
       "summary": [
-        "AIにすべてを任せた実験の20日目の様子",
-        "うまく稼げなかったAIが新しい作戦を発見した",
-        "自動でお金を生み出す仕組みの未来がわかる"
+        "AIが人間の指示を待たずに自分で考えて働く時代が来ます",
+        "面倒な仕事や作業をすべてAIが自動でやってくれるようになります",
+        "ビジネスのやり方が大きく変わり誰でも新しい収入を得られます"
       ],
-      "highlight": "AIが自分で考えて新しい稼ぎ方を見つけられるようになった"
+      "highlight": "AIが自分で考えて仕事を進めてくれるようになった"
     }
   ],
-  "trending_keywords": [
-    "OpenAI"
-  ]
+  "trending_keywords": []
 }
