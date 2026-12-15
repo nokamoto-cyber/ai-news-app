@@ -1,60 +1,63 @@
 {
-  "updated_at": "2026-12-14 18:50",
+  "updated_at": "2026-12-16 00:55",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
-      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
-      "title_ja": "AIがプログラムを作ってくれる時代の変化",
-      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
-      "likes": 189,
-      "comments": 285,
-      "published_at": "2026-12-08",
+      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+      "title_ja": "テストが増えても安心できない？AI時代のプログラミング",
+      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+      "likes": 149,
+      "comments": 152,
+      "published_at": "2026-12-10",
       "lang": "en",
-      "score": 767.0,
+      "score": 464.0,
       "summary": [
-        "プロの仕事の半分以上をAIが代わって行う未来",
-        "面倒な作業が消えて新しいアイデアに集中できる",
-        "専門知識がなくてもアプリが作れる時代になる"
+        "AIが自動で作ったプログラムの点検作業が急増している",
+        "たくさん検査をしても本当に安全か分からず不安が残る",
+        "アプリを使う私たちも品質や安全性の問題に注意が必要"
       ],
-      "highlight": "誰でも簡単に思い通りのアプリを作れるようになった"
+      "highlight": "AIでプログラムが簡単に作れるようになった半面、その安全性を確かめる新しい悩みが生まれた"
     },
     {
       "rank": 2,
       "source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
-      "title_ja": "AIを使ったプログラム作りで大失敗しやすくなる問題",
+      "title_ja": "AIでプログラミングをすると予期せぬ失敗が起きやすくなる話",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "likes": 183,
+      "likes": 238,
       "comments": 0,
       "published_at": "2026-12-11",
       "lang": "ja",
-      "score": 191.0,
+      "score": 246.0,
       "summary": [
-        "AIにすべてお任せしてアプリを作ると後から大変なことになる",
-        "予測できないミスが重なって直すのがすごく難しくなってしまう",
-        "自分で確認する目が持てないとプログラマーの仕事が危険になる"
+        "AIにアプリを作らせると何が起きるか",
+        "同じ指示を出しても毎回違う結果になり",
+        "原因不明のミスが増えるリスクがある"
       ],
-      "highlight": "AIに丸投げしてものづくりをすると後から直せなくなるトラブルが増える"
+      "highlight": "便利なAI開発の裏にある予測できないリスクがわかる"
     },
     {
       "rank": 3,
       "source": "note",
-      "title": "【2026年12月14日】AIに仕事を任せる時代が始まる｜自律型AIが変えるビジネスと新たな収益機会",
-      "title_ja": "AIに仕事を任せる時代が始まる｜自律型AIが変えるビジネスと新たな収益機会",
-      "url": "https://note.com/tt_ap/n/n442b6480ee2e",
+      "title": "普通の学生が、ChatGPTを使って500円で売れる商品を作るなら、何をするのか。",
+      "title_ja": "普通の学生が、ChatGPTを使って500円で売れる商品を作るなら、何をするのか。",
+      "url": "https://note.com/bucks88/n/n9fe4bfe01c34",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-14",
+      "published_at": "2026-12-15",
       "lang": "ja",
-      "score": 137.0,
+      "score": 63.0,
       "summary": [
-        "AIが人間の指示を待たずに自分で考えて働く時代が来ます",
-        "面倒な仕事や作業をすべてAIが自動でやってくれるようになります",
-        "ビジネスのやり方が大きく変わり誰でも新しい収入を得られます"
+        "AIを使えば特別な技術がなくても商品が作れる",
+        "誰でも簡単に売れる作品やアイデアを作れる",
+        "副業をしてみたい学生や初心者におすすめ"
       ],
-      "highlight": "AIが自分で考えて仕事を進めてくれるようになった"
+      "highlight": "誰でもAIの力を借りて自分のアイデアを商品として売れるようになった"
     }
   ],
-  "trending_keywords": []
+  "trending_keywords": [
+    "ChatGPT",
+    "GPT"
+  ]
 }
