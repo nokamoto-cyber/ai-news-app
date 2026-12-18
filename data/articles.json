@@ -1,62 +1,63 @@
 {
-  "updated_at": "2026-12-17 11:01",
+  "updated_at": "2026-12-18 10:11",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
-      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
-      "title_ja": "AI時代のプログラミング：テストが増えても不安が消えない理由",
-      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
-      "likes": 151,
-      "comments": 161,
-      "published_at": "2026-12-10",
+      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+      "title_ja": "AIのシステム管理者をだます攻撃を試して弱点を直した話",
+      "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+      "likes": 64,
+      "comments": 82,
+      "published_at": "2026-12-15",
       "lang": "en",
-      "score": 484.0,
+      "score": 239.0,
       "summary": [
-        "AIが作ったプログラムの点検作業が急増している",
-        "自動で点検する仕組みがあっても内容の理解が追いつかない",
-        "プログラミングをする人とAIの関わり方が大きく変わる"
+        "AIにわざと意地悪な質問をして弱点を探した",
+        "40回の攻撃のうち12回が成功して改善につながった",
+        "安全にAIシステムを使うための大切な工夫がわかる"
       ],
-      "highlight": "AIが自動で大量の仕事をしてくれる一方で、本当に正しいか人間の目で確かめる難しさが浮き彫りになった"
+      "highlight": "AIの弱点をあらかじめ見つけて安全に使えるようにできるようになった"
     },
     {
       "rank": 2,
-      "source": "Zenn",
-      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
-      "title_ja": "AIを使ったアプリ作りは便利だけどトラブルが起きやすい",
-      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "likes": 257,
-      "comments": 1,
-      "published_at": "2026-12-11",
-      "lang": "ja",
-      "score": 267.0,
-      "summary": [
-        "AIが自動でプログラムを作る技術の落とし穴を解説",
-        "予測できないAI同士が合わさりミスを見つけにくくなる",
-        "自分でシステムを直せない人にとって大問題になる"
-      ],
-      "highlight": "AIに丸投げでアプリを作ると後から直せなくなるリスクがある"
-    },
-    {
-      "rank": 3,
       "source": "note",
-      "title": "生成AIアプリの本番運用設計｜ログ・監視・コスト・障害対応で詰まらないための実務チェック",
-      "title_ja": "生成AIアプリの本番運用設計｜ログ・監視・コスト・障害対応で詰まらないための実務チェック",
-      "url": "https://note.com/arcveil/n/nc1dac027a8a9",
+      "title": "ChatGPT、それ知ってるなら最初から教えてくれよ。笑",
+      "title_ja": "ChatGPT、それ知ってるなら最初から教えてくれよ。笑",
+      "url": "https://note.com/mild_bonobo5639/n/n7582bec99b72",
       "likes": 0,
       "comments": 0,
       "published_at": "2026-12-17",
       "lang": "ja",
-      "score": 51.0,
+      "score": 153.0,
       "summary": [
-        "AIをビジネスでずっと安定して使うためのコツです",
-        "お金のしすぎや突然の故障を防いで安心して動かせる",
-        "便利なAIサービスを私たちが毎日安全に使えるようになる"
+        "AIがあなたの好みを覚えて、もっと便利に使えるようになったよ",
+        "毎回説明しなくても、自分にぴったりの答えをすぐ返してくれるよ",
+        "AIをもっと身近な相談相手としてスムーズに使えるようになるよ"
       ],
-      "highlight": "AIを安全でお得にずっと使い続けられるようになった"
+      "highlight": "いちいち説明しなくても AIが自分の好みをわかってくれるようになった"
+    },
+    {
+      "rank": 3,
+      "source": "Zenn",
+      "title": "AI時代、エンジニアは何を勉強すればいいのか？ジュニア目線で語ってみた",
+      "title_ja": "AI時代のエンジニアの勉強法について",
+      "url": "https://zenn.dev/ryuki_teraji/articles/fb42320d69f5d6",
+      "likes": 13,
+      "comments": 0,
+      "published_at": "2026-12-17",
+      "lang": "ja",
+      "score": 46.0,
+      "summary": [
+        "AIの登場でプログラミングの仕事が大きく変わろうとしています",
+        "機械に指示を出す力や新しい技術を学ぶ力が大切になります",
+        "未来の働き方に興味があるすべての人に関係するお話です"
+      ],
+      "highlight": "AIの進化に合わせて仕事のやり方が大きく変わる"
     }
   ],
   "trending_keywords": [
-    "生成AI"
+    "ChatGPT",
+    "GPT"
   ]
 }
