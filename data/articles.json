@@ -1,60 +1,62 @@
 {
-  "updated_at": "2026-12-19 10:00",
+  "updated_at": "2026-12-20 09:26",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
-      "title_ja": "AIのセキュリティ弱点を調べて対策した話",
+      "title_ja": "AIの仕事を邪魔する悪質な裏ワザを試して、安全性を高めた話",
       "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-      "likes": 75,
-      "comments": 96,
+      "likes": 85,
+      "comments": 120,
       "published_at": "2026-12-15",
       "lang": "en",
-      "score": 278.0,
+      "score": 336.0,
       "summary": [
-        "AIに意地悪な命令を出して危険性を試した",
-        "40個中12個のずるい命令がAIに通ってしまった",
-        "安全なAIを作るために弱点をしっかり直した"
+        "AIにわざと悪い命令を出して安全性を確かめた",
+        "40個のうち12個の攻撃が成功したので直した",
+        "私たちが安心して便利なAIを使えるようになる"
       ],
-      "highlight": "AIをだます悪い命令を見つけてしっかり対策できるようになった"
+      "highlight": "AIの弱点を見つけて対策することで、より安全にAIを頼れるようになった"
     },
     {
       "rank": 2,
-      "source": "note",
-      "title": "20261219 週間マーケット",
-      "title_ja": "20261219 週間マーケット",
-      "url": "https://note.com/large_panda5872/n/n7fcab784e27e",
-      "likes": 0,
-      "comments": 0,
-      "published_at": "2026-12-19",
-      "lang": "ja",
-      "score": 87.0,
-      "summary": [
-        "一週間の経済や株の動きをまとめています",
-        "世の中の景気がどうなっているかわかります",
-        "これからの生活や買い物の予定に役立ちます"
-      ],
-      "highlight": "世界や日本の経済の動きが短時間で簡単にわかるようになった"
-    },
-    {
-      "rank": 3,
       "source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
-      "title_ja": "AIを使ったプログラミングの疲れを減らす工夫",
+      "title_ja": "AIを使った仕事で、頭がパンクしないための簡単なコツ",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "likes": 53,
+      "likes": 78,
       "comments": 0,
       "published_at": "2026-12-18",
       "lang": "ja",
-      "score": 86.0,
+      "score": 96.0,
       "summary": [
-        "AIに仕事を手伝ってもらうときの疲れを減らす",
-        "頭の負担を軽くして作業がスムーズに進む",
-        "パソコン仕事をする人やAIを使うすべての人に関係する"
+        "AIと仕事をする時に、人間が感じる疲れを減らす方法",
+        "やることが整理されて、AIとのやりとりがスムーズになる",
+        "パソコンで仕事をする人や、AIを使いこなしたい人におすすめ"
       ],
-      "highlight": "AIを使うときの疲れが減ってスムーズに作業できるようになる"
+      "highlight": "AIを使うときの疲れが減って、仕事がぐっと進めやすくなった"
+    },
+    {
+      "rank": 3,
+      "source": "note",
+      "title": "【12/20】今日のAI・LLMニュース5本：米FAAの航空管制AI「SMART」に内部告発、「拙速な導入で安全にリスク」と議会へ書簡",
+      "title_ja": "アメリカの飛行機を管理するAIに、安全性を心配する声が出ています",
+      "url": "https://note.com/gx2/n/nf6850b981296",
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-20",
+      "lang": "ja",
+      "score": 94.0,
+      "summary": [
+        "飛行機を安全に飛ばすための新しいAIシステムに問題が指摘されました",
+        "十分なテストをしないまま急いで導入すると事故の危険があると心配されています",
+        "私たちが飛行機に乗るときの安全性や、新しい技術の進め方を考えさせられる話題です"
+      ],
+      "highlight": "便利なAIを急いで使うことの危険性や、安全の大切さが改めて注目されるようになりました"
     }
   ],
-  "trending_keywords": []
+  "trending_keywords": [
+    "LLM"
+  ]
 }
