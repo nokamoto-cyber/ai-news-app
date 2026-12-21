@@ -1,62 +1,60 @@
 {
-  "updated_at": "2026-12-20 09:26",
+  "updated_at": "2026-12-21 09:54",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
-      "title_ja": "AIの仕事を邪魔する悪質な裏ワザを試して、安全性を高めた話",
+      "title_ja": "AIのセキュリティを安全に強化するテスト",
       "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-      "likes": 85,
-      "comments": 120,
+      "likes": 99,
+      "comments": 142,
       "published_at": "2026-12-15",
       "lang": "en",
-      "score": 336.0,
+      "score": 394.0,
       "summary": [
-        "AIにわざと悪い命令を出して安全性を確かめた",
-        "40個のうち12個の攻撃が成功したので直した",
-        "私たちが安心して便利なAIを使えるようになる"
+        "AIを騙す悪い質問を40回試して弱点を探したよ",
+        "うまく動いた12個の弱点をしっかり直したんだ",
+        "みんなが安全にAIを使えるようになるよ"
       ],
-      "highlight": "AIの弱点を見つけて対策することで、より安全にAIを頼れるようになった"
+      "highlight": "AIがもっと安全に使えるようになった"
     },
     {
       "rank": 2,
-      "source": "Zenn",
-      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
-      "title_ja": "AIを使った仕事で、頭がパンクしないための簡単なコツ",
-      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "likes": 78,
+      "source": "note",
+      "title": "風見鶏の知性を終わらせる―― Execution Observatory 1.0.0公開",
+      "title_ja": "風見鶏の知性を終わらせる―― Execution Observatory 1.0.0公開",
+      "url": "https://note.com/639228_novel/n/nf86881ca2f03",
+      "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-18",
+      "published_at": "2026-12-21",
       "lang": "ja",
-      "score": 96.0,
+      "score": 177.0,
       "summary": [
-        "AIと仕事をする時に、人間が感じる疲れを減らす方法",
-        "やることが整理されて、AIとのやりとりがスムーズになる",
-        "パソコンで仕事をする人や、AIを使いこなしたい人におすすめ"
+        "AIがその場のノリで適当な嘘をつくのを防ぐ新しい仕組みが登場しました",
+        "AIの頭の中を厳しくチェックして正しい答えだけを出すようにできます",
+        "AIをより安心して仕事や毎日の生活で使えるようになります"
       ],
-      "highlight": "AIを使うときの疲れが減って、仕事がぐっと進めやすくなった"
+      "highlight": "AIが嘘をつかずにいつも正しい答えを出せるようになった"
     },
     {
       "rank": 3,
-      "source": "note",
-      "title": "【12/20】今日のAI・LLMニュース5本：米FAAの航空管制AI「SMART」に内部告発、「拙速な導入で安全にリスク」と議会へ書簡",
-      "title_ja": "アメリカの飛行機を管理するAIに、安全性を心配する声が出ています",
-      "url": "https://note.com/gx2/n/nf6850b981296",
-      "likes": 0,
+      "source": "Zenn",
+      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+      "title_ja": "AIを使ったプログラミングの疲れを減らす工夫",
+      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+      "likes": 90,
       "comments": 0,
-      "published_at": "2026-12-20",
+      "published_at": "2026-12-18",
       "lang": "ja",
-      "score": 94.0,
+      "score": 98.0,
       "summary": [
-        "飛行機を安全に飛ばすための新しいAIシステムに問題が指摘されました",
-        "十分なテストをしないまま急いで導入すると事故の危険があると心配されています",
-        "私たちが飛行機に乗るときの安全性や、新しい技術の進め方を考えさせられる話題です"
+        "AIに頼る時の複雑な作業を軽くするコツを紹介",
+        "面倒な手順を減らしてスムーズに作業が進む",
+        "パソコン仕事をする人やAIを使う人に役立つ"
       ],
-      "highlight": "便利なAIを急いで使うことの危険性や、安全の大切さが改めて注目されるようになりました"
+      "highlight": "AIを使った作業で頭がパンクするのを防げるようになった"
     }
   ],
-  "trending_keywords": [
-    "LLM"
-  ]
+  "trending_keywords": []
 }
