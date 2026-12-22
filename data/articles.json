@@ -1,60 +1,62 @@
 {
-  "updated_at": "2026-12-21 09:54",
+  "updated_at": "2026-12-22 12:00",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
-      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
-      "title_ja": "AIのセキュリティを安全に強化するテスト",
-      "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-      "likes": 99,
-      "comments": 142,
-      "published_at": "2026-12-15",
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "title_ja": "AIエージェントの安全装置：カフェの新しい店員は指示されたとおりに動いた",
+      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+      "likes": 124,
+      "comments": 146,
+      "published_at": "2026-12-18",
       "lang": "en",
-      "score": 394.0,
+      "score": 430.0,
       "summary": [
-        "AIを騙す悪い質問を40回試して弱点を探したよ",
-        "うまく動いた12個の弱点をしっかり直したんだ",
-        "みんなが安全にAIを使えるようになるよ"
+        "AIはルールを守るのが苦手で思わぬ失敗をすることがあります",
+        "AIが暴走しないようしっかりルールを守らせる仕組みが注目されています",
+        "これからは安心して便利なAIを生活や仕事で使えるようになります"
       ],
-      "highlight": "AIがもっと安全に使えるようになった"
+      "highlight": "AIが勝手に暴走せず安心して便利な手伝いをしてくれるようになった"
     },
     {
       "rank": 2,
-      "source": "note",
-      "title": "風見鶏の知性を終わらせる―― Execution Observatory 1.0.0公開",
-      "title_ja": "風見鶏の知性を終わらせる―― Execution Observatory 1.0.0公開",
-      "url": "https://note.com/639228_novel/n/nf86881ca2f03",
-      "likes": 0,
-      "comments": 0,
-      "published_at": "2026-12-21",
-      "lang": "ja",
-      "score": 177.0,
-      "summary": [
-        "AIがその場のノリで適当な嘘をつくのを防ぐ新しい仕組みが登場しました",
-        "AIの頭の中を厳しくチェックして正しい答えだけを出すようにできます",
-        "AIをより安心して仕事や毎日の生活で使えるようになります"
-      ],
-      "highlight": "AIが嘘をつかずにいつも正しい答えを出せるようになった"
-    },
-    {
-      "rank": 3,
       "source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "title_ja": "AIを使ったプログラミングの疲れを減らす工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "likes": 90,
-      "comments": 0,
+      "likes": 106,
+      "comments": 1,
       "published_at": "2026-12-18",
       "lang": "ja",
-      "score": 98.0,
+      "score": 116.0,
       "summary": [
-        "AIに頼る時の複雑な作業を軽くするコツを紹介",
-        "面倒な手順を減らしてスムーズに作業が進む",
-        "パソコン仕事をする人やAIを使う人に役立つ"
+        "AIに頼る時の複雑な作業による疲れを減らす方法",
+        "頭がごちゃごちゃせずにスムーズに仕事が進む",
+        "パソコン作業を楽にしたいすべての人に関係する"
       ],
-      "highlight": "AIを使った作業で頭がパンクするのを防げるようになった"
+      "highlight": "AIとのやり取りで頭が疲れる悩みをスッキリ解決できるようになった"
+    },
+    {
+      "rank": 3,
+      "source": "note",
+      "title": "【AI入門】AIを乗り換えるときに持っていくもの",
+      "title_ja": "AIを別のものに変えるときに大切なこと",
+      "url": "https://note.com/teachershu/n/nc75e80998ae2",
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-22",
+      "lang": "ja",
+      "score": 57.0,
+      "summary": [
+        "AIを乗り換えるときの準備について解説している",
+        "これまでの設定や履歴を次のAIにスムーズに引き継げる",
+        "別のAIを試したい人やより便利に使いたい人におすすめ"
+      ],
+      "highlight": "お気に入りのAIをいつでも気軽に乗り換えられるようになった"
     }
   ],
-  "trending_keywords": []
+  "trending_keywords": [
+    "AIエージェント"
+  ]
 }
