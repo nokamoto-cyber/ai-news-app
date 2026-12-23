@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-22 12:00",
+  "updated_at": "2026-12-23 10:57",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
-      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
-      "title_ja": "AIエージェントの安全装置：カフェの新しい店員は指示されたとおりに動いた",
-      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
-      "likes": 124,
-      "comments": 146,
-      "published_at": "2026-12-18",
+      "title": "Can you prove why your AI declined a customer?",
+      "title_ja": "AIがなぜその判断をしたのかを証明できるようになる",
+      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "likes": 132,
+      "comments": 197,
+      "published_at": "2026-12-19",
       "lang": "en",
-      "score": 430.0,
+      "score": 537.0,
       "summary": [
-        "AIはルールを守るのが苦手で思わぬ失敗をすることがあります",
-        "AIが暴走しないようしっかりルールを守らせる仕組みが注目されています",
-        "これからは安心して便利なAIを生活や仕事で使えるようになります"
+        "AIが下した決断の理由を後から証明できる技術が登場",
+        "人間には難しかったAIの複雑な考えの道すじがわかる",
+        "ローンや就職の審査でAIを使う時により安心できる"
       ],
-      "highlight": "AIが勝手に暴走せず安心して便利な手伝いをしてくれるようになった"
+      "highlight": "AIの複雑な判断の理由がはっきりとわかるようになった"
     },
     {
       "rank": 2,
@@ -25,38 +25,39 @@
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "title_ja": "AIを使ったプログラミングの疲れを減らす工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "likes": 106,
+      "likes": 116,
       "comments": 1,
       "published_at": "2026-12-18",
       "lang": "ja",
-      "score": 116.0,
+      "score": 126.0,
       "summary": [
-        "AIに頼る時の複雑な作業による疲れを減らす方法",
-        "頭がごちゃごちゃせずにスムーズに仕事が進む",
-        "パソコン作業を楽にしたいすべての人に関係する"
+        "AIに仕事を手伝ってもらうときの疲れを減らす方法です",
+        "頭の中を整理してAIに分かりやすく伝えるコツがわかります",
+        "パソコンで何かを作ったり作業したりするすべての人に役立ちます"
       ],
-      "highlight": "AIとのやり取りで頭が疲れる悩みをスッキリ解決できるようになった"
+      "highlight": "AIとのやり取りがスムーズになり、頭が疲れない快適な作業ができるようになる"
     },
     {
       "rank": 3,
       "source": "note",
-      "title": "【AI入門】AIを乗り換えるときに持っていくもの",
-      "title_ja": "AIを別のものに変えるときに大切なこと",
-      "url": "https://note.com/teachershu/n/nc75e80998ae2",
+      "title": "【AI入門】Geminiとは何か、初心者にもやさしく解説",
+      "title_ja": "Geminiとは何か、初心者にもやさしく解説",
+      "url": "https://note.com/teachershu/n/n6c2bda3bbd95",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-22",
+      "published_at": "2026-12-23",
       "lang": "ja",
-      "score": 57.0,
+      "score": 67.0,
       "summary": [
-        "AIを乗り換えるときの準備について解説している",
-        "これまでの設定や履歴を次のAIにスムーズに引き継げる",
-        "別のAIを試したい人やより便利に使いたい人におすすめ"
+        "Googleが作ったとても賢いAIのことです",
+        "質問に答えたり文章を作ったりしてくれます",
+        "スマホを使うすべての人に便利になります"
       ],
-      "highlight": "お気に入りのAIをいつでも気軽に乗り換えられるようになった"
+      "highlight": "Googleの賢いAIといつでもおしゃべりできるようになった"
     }
   ],
   "trending_keywords": [
-    "AIエージェント"
+    "Gemini",
+    "Google"
   ]
 }
