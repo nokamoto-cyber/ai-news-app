@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-23 10:57",
+  "updated_at": "2026-12-24 11:12",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "Can you prove why your AI declined a customer?",
-      "title_ja": "AIがなぜその判断をしたのかを証明できるようになる",
+      "title_ja": "AIがなぜその判断をしたのか理由を説明できるようになる",
       "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
-      "likes": 132,
-      "comments": 197,
+      "likes": 147,
+      "comments": 258,
       "published_at": "2026-12-19",
       "lang": "en",
-      "score": 537.0,
+      "score": 674.0,
       "summary": [
-        "AIが下した決断の理由を後から証明できる技術が登場",
-        "人間には難しかったAIの複雑な考えの道すじがわかる",
-        "ローンや就職の審査でAIを使う時により安心できる"
+        "AIが下した判断の理由が分からず困っていた問題",
+        "複雑なAIの考えを誰でもわかるように見せる技術",
+        "AIの審査に落ちた理由がはっきり分かる未来"
       ],
-      "highlight": "AIの複雑な判断の理由がはっきりとわかるようになった"
+      "highlight": "AIが断った理由を誰でも納得できるように説明してもらえるようになった"
     },
     {
       "rank": 2,
@@ -25,39 +25,41 @@
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "title_ja": "AIを使ったプログラミングの疲れを減らす工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "likes": 116,
+      "likes": 121,
       "comments": 1,
       "published_at": "2026-12-18",
       "lang": "ja",
-      "score": 126.0,
+      "score": 131.0,
       "summary": [
-        "AIに仕事を手伝ってもらうときの疲れを減らす方法です",
-        "頭の中を整理してAIに分かりやすく伝えるコツがわかります",
-        "パソコンで何かを作ったり作業したりするすべての人に役立ちます"
+        "AIで作る時の大変さを減らす方法を解説",
+        "面倒な作業を整理して頭の疲れを軽くする",
+        "これからAIで何か作ってみたい人におすすめ"
       ],
-      "highlight": "AIとのやり取りがスムーズになり、頭が疲れない快適な作業ができるようになる"
+      "highlight": "AIを使うときの頭の疲れを減らしてスムーズに作業できるようになる"
     },
     {
       "rank": 3,
       "source": "note",
-      "title": "【AI入門】Geminiとは何か、初心者にもやさしく解説",
-      "title_ja": "Geminiとは何か、初心者にもやさしく解説",
-      "url": "https://note.com/teachershu/n/n6c2bda3bbd95",
+      "title": "ChatGPT・Claude・Geminiの使い分けで迷う人へ。課金は「仕事の分け方」で決める3つの線引き",
+      "title_ja": "AIの使い分けと有料プランの選び方",
+      "url": "https://note.com/pure_abelia328/n/n1e9acb227c3b",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-23",
+      "published_at": "2026-12-24",
       "lang": "ja",
-      "score": 67.0,
+      "score": 56.0,
       "summary": [
-        "Googleが作ったとても賢いAIのことです",
-        "質問に答えたり文章を作ったりしてくれます",
-        "スマホを使うすべての人に便利になります"
+        "3つの有名AIの得意なことと違いがわかる",
+        "自分の目的に合わせてお金を払う価値がわかる",
+        "毎日の仕事や作業がもっとラクになる"
       ],
-      "highlight": "Googleの賢いAIといつでもおしゃべりできるようになった"
+      "highlight": "自分にぴったりのAIを選んで仕事をもっとラクにできるようになった"
     }
   ],
   "trending_keywords": [
-    "Gemini",
-    "Google"
+    "ChatGPT",
+    "GPT",
+    "Claude",
+    "Gemini"
   ]
 }
