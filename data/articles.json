@@ -1,65 +1,60 @@
 {
-  "updated_at": "2026-12-24 11:12",
+  "updated_at": "2026-12-25 11:08",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "Can you prove why your AI declined a customer?",
-      "title_ja": "AIがなぜその判断をしたのか理由を説明できるようになる",
+      "title_ja": "AIがなぜその判断をしたのか説明できるようになる",
       "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
-      "likes": 147,
-      "comments": 258,
+      "likes": 145,
+      "comments": 300,
       "published_at": "2026-12-19",
       "lang": "en",
-      "score": 674.0,
+      "score": 756.0,
       "summary": [
-        "AIが下した判断の理由が分からず困っていた問題",
-        "複雑なAIの考えを誰でもわかるように見せる技術",
-        "AIの審査に落ちた理由がはっきり分かる未来"
+        "AIが下した結論の理由をあとから明確に確かめられる",
+        "なぜ不採用や審査落ちになったのか納得しやすくなる",
+        "AIの判断を誰もが安心して生活や仕事で使える"
       ],
-      "highlight": "AIが断った理由を誰でも納得できるように説明してもらえるようになった"
+      "highlight": "AIがなぜその答えを出したのか人間がしっかり確かめられるようになった"
     },
     {
       "rank": 2,
-      "source": "Zenn",
-      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
-      "title_ja": "AIを使ったプログラミングの疲れを減らす工夫",
-      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "likes": 121,
-      "comments": 1,
-      "published_at": "2026-12-18",
+      "source": "note",
+      "title": "AIが人類を滅亡させる？笑い事ではなくなってきたAIの進化",
+      "title_ja": "AIの進化がすごい！私たちの生活はどう変わる？",
+      "url": "https://note.com/hiroron7777/n/n7db679a6376e",
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-25",
       "lang": "ja",
       "score": 131.0,
       "summary": [
-        "AIで作る時の大変さを減らす方法を解説",
-        "面倒な作業を整理して頭の疲れを軽くする",
-        "これからAIで何か作ってみたい人におすすめ"
+        "AIが猛烈なスピードで賢くなっていることを解説",
+        "人間のように考えたり仕事を手伝ったりできるようになった",
+        "私たち全員の毎日の生活や働き方に大きく関係してくる"
       ],
-      "highlight": "AIを使うときの頭の疲れを減らしてスムーズに作業できるようになる"
+      "highlight": "AIが人間と同じように考えられるようになり、私たちの仕事や生活が大きく変わり始めた"
     },
     {
       "rank": 3,
-      "source": "note",
-      "title": "ChatGPT・Claude・Geminiの使い分けで迷う人へ。課金は「仕事の分け方」で決める3つの線引き",
-      "title_ja": "AIの使い分けと有料プランの選び方",
-      "url": "https://note.com/pure_abelia328/n/n1e9acb227c3b",
-      "likes": 0,
+      "source": "Zenn",
+      "title": "2026年末、AI コーディング環境の現在地",
+      "title_ja": "2026年末、AIコーディング環境の現在地",
+      "url": "https://zenn.dev/sasamuku/articles/ada3490bde22a4",
+      "likes": 31,
       "comments": 0,
       "published_at": "2026-12-24",
       "lang": "ja",
-      "score": 56.0,
+      "score": 64.0,
       "summary": [
-        "3つの有名AIの得意なことと違いがわかる",
-        "自分の目的に合わせてお金を払う価値がわかる",
-        "毎日の仕事や作業がもっとラクになる"
+        "AIが人間の代わりにプログラムを自動で作る時代になった",
+        "専門知識がなくても、AIに頼むだけでアプリが完成する",
+        "仕事や生活の道具を自分で簡単に作れる人が増えていく"
       ],
-      "highlight": "自分にぴったりのAIを選んで仕事をもっとラクにできるようになった"
+      "highlight": "専門知識がなくても、AIにお願いするだけで誰でも簡単にアプリを作れるようになった"
     }
   ],
-  "trending_keywords": [
-    "ChatGPT",
-    "GPT",
-    "Claude",
-    "Gemini"
-  ]
+  "trending_keywords": []
 }
