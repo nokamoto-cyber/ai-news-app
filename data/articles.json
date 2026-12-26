@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-12-25 11:08",
+  "updated_at": "2026-12-26 11:00",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "Can you prove why your AI declined a customer?",
-      "title_ja": "AIがなぜその判断をしたのか説明できるようになる",
+      "title_ja": "AIがなぜその判断をしたのか理由を説明できる技術",
       "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
       "likes": 145,
-      "comments": 300,
+      "comments": 306,
       "published_at": "2026-12-19",
       "lang": "en",
-      "score": 756.0,
+      "score": 768.0,
       "summary": [
-        "AIが下した結論の理由をあとから明確に確かめられる",
-        "なぜ不採用や審査落ちになったのか納得しやすくなる",
-        "AIの判断を誰もが安心して生活や仕事で使える"
+        "AIが人間の審査や手続きを断った理由がわかる",
+        "なぜダメだったのかを納得できる説明がもらえる",
+        "AIを使ったサービスを安心して使えるようになる"
       ],
-      "highlight": "AIがなぜその答えを出したのか人間がしっかり確かめられるようになった"
+      "highlight": "AIの判断に納得できないとき理由を教えてもらえるようになった"
     },
     {
       "rank": 2,
-      "source": "note",
-      "title": "AIが人類を滅亡させる？笑い事ではなくなってきたAIの進化",
-      "title_ja": "AIの進化がすごい！私たちの生活はどう変わる？",
-      "url": "https://note.com/hiroron7777/n/n7db679a6376e",
-      "likes": 0,
-      "comments": 0,
-      "published_at": "2026-12-25",
-      "lang": "ja",
-      "score": 131.0,
-      "summary": [
-        "AIが猛烈なスピードで賢くなっていることを解説",
-        "人間のように考えたり仕事を手伝ったりできるようになった",
-        "私たち全員の毎日の生活や働き方に大きく関係してくる"
-      ],
-      "highlight": "AIが人間と同じように考えられるようになり、私たちの仕事や生活が大きく変わり始めた"
-    },
-    {
-      "rank": 3,
       "source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
-      "title_ja": "2026年末、AIコーディング環境の現在地",
+      "title_ja": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/sasamuku/articles/ada3490bde22a4",
-      "likes": 31,
+      "likes": 63,
       "comments": 0,
       "published_at": "2026-12-24",
       "lang": "ja",
-      "score": 64.0,
+      "score": 81.0,
       "summary": [
-        "AIが人間の代わりにプログラムを自動で作る時代になった",
-        "専門知識がなくても、AIに頼むだけでアプリが完成する",
-        "仕事や生活の道具を自分で簡単に作れる人が増えていく"
+        "AIがプログラミングを手伝う仕組みが進化しています",
+        "専門知識がなくても、AIと会話するだけでアプリを作れます",
+        "ものづくりが身近になり、誰でもアイデアを形にできます"
       ],
-      "highlight": "専門知識がなくても、AIにお願いするだけで誰でも簡単にアプリを作れるようになった"
+      "highlight": "誰でも会話するだけで自分だけのアプリを作れるようになった"
+    },
+    {
+      "rank": 3,
+      "source": "note",
+      "title": "AIにコーチングしてもらいながら、2027年の計画を立てる",
+      "title_ja": "AIと相談しながら未来の計画を立てよう",
+      "url": "https://note.com/tamutamuco/n/n747fd1d7b8ed",
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-26",
+      "lang": "ja",
+      "score": 66.0,
+      "summary": [
+        "AIがあなたの専属コーチになって未来の計画を一緒につくってくれる方法",
+        "自分だけでは思いつかない夢や目標を、対話しながら具体的に形にできる",
+        "先の予定をしっかり考えたい人や、新しい年に向けて準備したい人におすすめ"
+      ],
+      "highlight": "AIがあなた専属のコーチになって、実現したい未来の計画を一緒に作ってくれるようになった"
     }
   ],
   "trending_keywords": []
