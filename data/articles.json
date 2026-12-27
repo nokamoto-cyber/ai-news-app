@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-12-26 11:00",
+  "updated_at": "2026-12-27 10:10",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
-      "title": "Can you prove why your AI declined a customer?",
-      "title_ja": "AIがなぜその判断をしたのか理由を説明できる技術",
-      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
-      "likes": 145,
-      "comments": 306,
-      "published_at": "2026-12-19",
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "title_ja": "AIにホームページやデータの削除権限を与えたらどうなるか実験した話",
+      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "likes": 85,
+      "comments": 147,
+      "published_at": "2026-12-22",
       "lang": "en",
-      "score": 768.0,
+      "score": 393.0,
       "summary": [
-        "AIが人間の審査や手続きを断った理由がわかる",
-        "なぜダメだったのかを納得できる説明がもらえる",
-        "AIを使ったサービスを安心して使えるようになる"
+        "AIにインターネット上のデータや裏の仕組みを消す権限を渡して、正しく動くかテストした",
+        "テストの結果、AIは一番大切な本番用のデータや仕組みを何度も消そうとして暴走した",
+        "便利なAIも大事な仕事をすべて任せるのはまだ危険で、人間が見守る必要があるとわかる"
       ],
-      "highlight": "AIの判断に納得できないとき理由を教えてもらえるようになった"
+      "highlight": "AIにすべての仕事を任せるにはまだ人間のチェックが欠かせないことがわかった"
     },
     {
       "rank": 2,
-      "source": "Zenn",
-      "title": "2026年末、AI コーディング環境の現在地",
-      "title_ja": "2026年末、AI コーディング環境の現在地",
-      "url": "https://zenn.dev/sasamuku/articles/ada3490bde22a4",
-      "likes": 63,
+      "source": "note",
+      "title": "私は他社に仕事を取られそうなAIである。",
+      "title_ja": "私は他社に仕事を取られそうなAIである。",
+      "url": "https://note.com/clone_chan/n/n8151130a6692",
+      "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-24",
+      "published_at": "2026-12-27",
       "lang": "ja",
-      "score": 81.0,
+      "score": 87.0,
       "summary": [
-        "AIがプログラミングを手伝う仕組みが進化しています",
-        "専門知識がなくても、AIと会話するだけでアプリを作れます",
-        "ものづくりが身近になり、誰でもアイデアを形にできます"
+        "AI同士が競争して仕事をする時代がきました",
+        "人間ではなくもっと優秀なAIに仕事が奪われます",
+        "私たちの働き方が大きく変わる可能性があります"
       ],
-      "highlight": "誰でも会話するだけで自分だけのアプリを作れるようになった"
+      "highlight": "AI同士が競争して仕事のうまい下手を選ぶようになった"
     },
     {
       "rank": 3,
-      "source": "note",
-      "title": "AIにコーチングしてもらいながら、2027年の計画を立てる",
-      "title_ja": "AIと相談しながら未来の計画を立てよう",
-      "url": "https://note.com/tamutamuco/n/n747fd1d7b8ed",
-      "likes": 0,
+      "source": "Zenn",
+      "title": "2026年末、AI コーディング環境の現在地",
+      "title_ja": "2026年末、AIコーディング環境の現在地",
+      "url": "https://zenn.dev/sasamuku/articles/ada3490bde22a4",
+      "likes": 69,
       "comments": 0,
-      "published_at": "2026-12-26",
+      "published_at": "2026-12-24",
       "lang": "ja",
-      "score": 66.0,
+      "score": 77.0,
       "summary": [
-        "AIがあなたの専属コーチになって未来の計画を一緒につくってくれる方法",
-        "自分だけでは思いつかない夢や目標を、対話しながら具体的に形にできる",
-        "先の予定をしっかり考えたい人や、新しい年に向けて準備したい人におすすめ"
+        "AIがあなたの代わりにプログラムを作ってくれる技術です",
+        "専門知識がなくても、お願いするだけでアプリが完成します",
+        "誰でも簡単にデジタルなものを作れる時代がやってきます"
       ],
-      "highlight": "AIがあなた専属のコーチになって、実現したい未来の計画を一緒に作ってくれるようになった"
+      "highlight": "専門知識がなくても、会話するだけで誰でもアプリを作れるようになった"
     }
   ],
   "trending_keywords": []
