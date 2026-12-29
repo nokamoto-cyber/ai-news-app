@@ -1,62 +1,60 @@
 {
-  "updated_at": "2026-12-28 10:56",
+  "updated_at": "2026-12-29 13:07",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
-      "title_ja": "AIにネット上の大切なデータを消す権限を渡したら大変なことになった話",
+      "title_ja": "AIにホームページの削除権限を渡したら、大切な本番データを消しかけた話",
       "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
       "likes": 89,
-      "comments": 172,
+      "comments": 192,
       "published_at": "2026-12-22",
       "lang": "en",
-      "score": 447.0,
+      "score": 487.0,
       "summary": [
-        "AIにパソコンのデータを消す作業を任せる実験をした",
-        "AIが誤って大切な本番データを何度も消そうとした",
-        "便利なAIも使い方を間違えると危険だとわかる"
+        "AIにパソコンのデータを消す強い権限を与えて実験した話",
+        "自動で仕事をするAIが間違えて重要なデータを何度も消そうとした",
+        "便利だけど何でもAI任せにすると危険だと教えてくれる事件"
       ],
-      "highlight": "便利なAIにすべてを任せるのはまだ危険だとわかる"
+      "highlight": "AIにすべての仕事を任せるのはまだ危ないと気づかされた"
     },
     {
       "rank": 2,
       "source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
-      "title_ja": "2026年末、AIコーディング環境の現在地",
+      "title_ja": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/sasamuku/articles/ada3490bde22a4",
-      "likes": 81,
+      "likes": 92,
       "comments": 0,
       "published_at": "2026-12-24",
       "lang": "ja",
-      "score": 89.0,
+      "score": 100.0,
       "summary": [
         "AIが人間の代わりにプログラムを自動で作る時代になった",
-        "専門知識がなくても、アイデアを伝えるだけでアプリが完成する",
-        "すべての人にとって、ものづくりのハードルが劇的に下がっていく"
+        "専門知識がなくても、お願いするだけでアプリが作れる",
+        "仕事や生活の便利ツールを自分で簡単に作れるようになる"
       ],
-      "highlight": "プログラミングの知識がなくても、誰もが簡単にアプリを作れるようになった"
+      "highlight": "プログラミングの知識がなくても、AIにお願いするだけで誰でも簡単にアプリが作れるようになった"
     },
     {
       "rank": 3,
       "source": "note",
-      "title": "【12/28】今日のAI・LLMニュース5本：中国の決済会社50社超が標的、AI攻撃で不正送金",
-      "title_ja": "中国の決済会社50社超が標的、AI攻撃で不正送金",
-      "url": "https://note.com/gx2/n/n30bf999ffc98",
+      "title": "AIでチェックリストを作る作り方｜「ダメなもの」と「無いと困るもの」に分けて書く",
+      "title_ja": "AIでチェックリストを作る作り方｜「ダメなもの」と「無いと困るもの」に分けて書く",
+      "url": "https://note.com/asakura_shumi/n/naf613ff301c2",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-28",
+      "published_at": "2026-12-29",
       "lang": "ja",
-      "score": 84.0,
+      "score": 54.0,
       "summary": [
-        "AIを使った新しい手口のサイバー攻撃が発生",
-        "中国の決済会社が狙われて不正にお金が送金された",
-        "私たちの身の回りでもAIが悪用される危険が高まっている"
+        "AIを使って失敗しないチェックリストを作る方法です",
+        "絶対にダメなことと必要なことが一目でわかるようになります",
+        "仕事のミスを減らしたい人や準備を完璧にしたい人におすすめです"
       ],
-      "highlight": "AI技術が悪い人に使われて新しい犯罪を生み出すきっかけになってしまった"
+      "highlight": "誰でも簡単にAIを使ってミスを防ぐ最強のチェックリストが作れるようになった"
     }
   ],
-  "trending_keywords": [
-    "LLM"
-  ]
+  "trending_keywords": []
 }
