@@ -1,60 +1,62 @@
 {
-  "updated_at": "2026-12-29 13:07",
+  "updated_at": "2026-12-30 11:24",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
-      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
-      "title_ja": "AIにホームページの削除権限を渡したら、大切な本番データを消しかけた話",
-      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
-      "likes": 89,
-      "comments": 192,
-      "published_at": "2026-12-22",
+      "title": "LLM as a Judge: I Made the Wrong Answer Longer, and Right Verdicts Fell From 144 to 116 of 160",
+      "title_ja": "AIの採点者は回答が長いだけで「いい答え」と勘違いしてしまう",
+      "url": "https://dev.to/vladimir_beskorovainyi/llm-as-a-judge-i-made-the-wrong-answer-longer-and-right-verdicts-fell-from-144-to-116-of-160-2nig",
+      "likes": 36,
+      "comments": 182,
+      "published_at": "2026-12-25",
       "lang": "en",
-      "score": 487.0,
+      "score": 411.0,
       "summary": [
-        "AIにパソコンのデータを消す強い権限を与えて実験した話",
-        "自動で仕事をするAIが間違えて重要なデータを何度も消そうとした",
-        "便利だけど何でもAI任せにすると危険だと教えてくれる事件"
+        "AIの答えを別のAIが審査する仕組みに新しい実験が行われた",
+        "中身が薄くても文章を長くするだけでAIの評価が下がってしまった",
+        "正しくAIを採点する仕組み作りがこれからもっと重要になる"
       ],
-      "highlight": "AIにすべての仕事を任せるのはまだ危ないと気づかされた"
+      "highlight": "AIの審査員が文章の長さにごまかされない正確な仕組みに進化する"
     },
     {
       "rank": 2,
       "source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
-      "title_ja": "2026年末、AI コーディング環境の現在地",
+      "title_ja": "2026年末、AIコーディング環境の現在地",
       "url": "https://zenn.dev/sasamuku/articles/ada3490bde22a4",
-      "likes": 92,
+      "likes": 96,
       "comments": 0,
       "published_at": "2026-12-24",
       "lang": "ja",
-      "score": 100.0,
+      "score": 104.0,
       "summary": [
-        "AIが人間の代わりにプログラムを自動で作る時代になった",
-        "専門知識がなくても、お願いするだけでアプリが作れる",
-        "仕事や生活の便利ツールを自分で簡単に作れるようになる"
+        "AIがあなたの代わりにプログラムを作ってくれる技術です",
+        "専門知識がなくても、お願いするだけでアプリを作れます",
+        "誰もが簡単にアイデアを形にできる時代が来ています"
       ],
-      "highlight": "プログラミングの知識がなくても、AIにお願いするだけで誰でも簡単にアプリが作れるようになった"
+      "highlight": "プログラミングの知識がなくても、誰もが自由にお願いしてアプリを作れるようになった"
     },
     {
       "rank": 3,
       "source": "note",
-      "title": "AIでチェックリストを作る作り方｜「ダメなもの」と「無いと困るもの」に分けて書く",
-      "title_ja": "AIでチェックリストを作る作り方｜「ダメなもの」と「無いと困るもの」に分けて書く",
-      "url": "https://note.com/asakura_shumi/n/naf613ff301c2",
+      "title": "AIリテラシーで異世界転生vol.9",
+      "title_ja": "AIリテラシーで異世界転生vol.9",
+      "url": "https://note.com/ai_no_monogatari/n/n3cc9261281e9",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-29",
+      "published_at": "2026-12-30",
       "lang": "ja",
-      "score": 54.0,
+      "score": 81.0,
       "summary": [
-        "AIを使って失敗しないチェックリストを作る方法です",
-        "絶対にダメなことと必要なことが一目でわかるようになります",
-        "仕事のミスを減らしたい人や準備を完璧にしたい人におすすめです"
+        "AIの基礎知識をわかりやすく解説する人気連載の第9弾です",
+        "難しいAIの仕組みを身近な例で楽しく学べるようになります",
+        "これからの時代に必須となるAIスキルが自然と身につきます"
       ],
-      "highlight": "誰でも簡単にAIを使ってミスを防ぐ最強のチェックリストが作れるようになった"
+      "highlight": "難しいAIの知識がマンガ感覚で楽しく学べるようになった"
     }
   ],
-  "trending_keywords": []
+  "trending_keywords": [
+    "LLM"
+  ]
 }
