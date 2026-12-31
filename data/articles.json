@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-12-30 11:24",
+  "updated_at": "2026-12-31 11:08",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "LLM as a Judge: I Made the Wrong Answer Longer, and Right Verdicts Fell From 144 to 116 of 160",
-      "title_ja": "AIの採点者は回答が長いだけで「いい答え」と勘違いしてしまう",
+      "title_ja": "AIの採点者は、文章が長いだけで正しい答えだと勘違いしてしまうことがわかりました",
       "url": "https://dev.to/vladimir_beskorovainyi/llm-as-a-judge-i-made-the-wrong-answer-longer-and-right-verdicts-fell-from-144-to-116-of-160-2nig",
-      "likes": 36,
-      "comments": 182,
+      "likes": 37,
+      "comments": 201,
       "published_at": "2026-12-25",
       "lang": "en",
-      "score": 411.0,
+      "score": 450.0,
       "summary": [
-        "AIの答えを別のAIが審査する仕組みに新しい実験が行われた",
-        "中身が薄くても文章を長くするだけでAIの評価が下がってしまった",
-        "正しくAIを採点する仕組み作りがこれからもっと重要になる"
+        "AIのテストで正解する答えをわざと長くしたらAIの採点ミスが増えた",
+        "中身が薄くても長いだけで正しいと誤解するAIの弱点が見つかった",
+        "AIを正しく使いたい人やAIの仕組みをより良くしたい人に関係する"
       ],
-      "highlight": "AIの審査員が文章の長さにごまかされない正確な仕組みに進化する"
+      "highlight": "AIが文章の長さにごまかされない賢い仕組みにアップデートされるようになる"
     },
     {
       "rank": 2,
       "source": "Zenn",
-      "title": "2026年末、AI コーディング環境の現在地",
-      "title_ja": "2026年末、AIコーディング環境の現在地",
-      "url": "https://zenn.dev/sasamuku/articles/ada3490bde22a4",
-      "likes": 96,
+      "title": "2026年 AIハーネスの学びをまとめてみた",
+      "title_ja": "2026年 AIハーネスの学びをまとめてみた",
+      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+      "likes": 78,
       "comments": 0,
-      "published_at": "2026-12-24",
+      "published_at": "2026-12-29",
       "lang": "ja",
-      "score": 104.0,
+      "score": 96.0,
       "summary": [
-        "AIがあなたの代わりにプログラムを作ってくれる技術です",
-        "専門知識がなくても、お願いするだけでアプリを作れます",
-        "誰もが簡単にアイデアを形にできる時代が来ています"
+        "AIを上手に使いこなすための大切なコツを解説",
+        "面倒な作業をAIにお任せして効率よく進められる",
+        "これからの時代を生きるすべての人に関係する"
       ],
-      "highlight": "プログラミングの知識がなくても、誰もが自由にお願いしてアプリを作れるようになった"
+      "highlight": "誰でも簡単にAIを相棒にして仕事や勉強をサクサク進められるようになった"
     },
     {
       "rank": 3,
       "source": "note",
-      "title": "AIリテラシーで異世界転生vol.9",
-      "title_ja": "AIリテラシーで異世界転生vol.9",
-      "url": "https://note.com/ai_no_monogatari/n/n3cc9261281e9",
+      "title": "AIに訛りがうつっちゃった！？ ゲームで気づいた人間らしさ。",
+      "title_ja": "AIに訛りがうつっちゃった！？ ゲームで気づいた人間らしさ。",
+      "url": "https://note.com/m_naoki_819/n/n43ebb435280d",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-30",
+      "published_at": "2026-12-31",
       "lang": "ja",
-      "score": 81.0,
+      "score": 96.0,
       "summary": [
-        "AIの基礎知識をわかりやすく解説する人気連載の第9弾です",
-        "難しいAIの仕組みを身近な例で楽しく学べるようになります",
-        "これからの時代に必須となるAIスキルが自然と身につきます"
+        "AIが人間の言葉のクセを真似するようになりました",
+        "ゲームの中でAIが地域の言葉を話す変化が見られます",
+        "AIがもっと人間らしく身近な存在になっていきます"
       ],
-      "highlight": "難しいAIの知識がマンガ感覚で楽しく学べるようになった"
+      "highlight": "AIが人間のクセを覚えてもっと人間らしく話せるようになった"
     }
   ],
   "trending_keywords": [
