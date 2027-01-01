@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-31 11:08",
+  "updated_at": "2027-01-01 11:24",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
       "title": "LLM as a Judge: I Made the Wrong Answer Longer, and Right Verdicts Fell From 144 to 116 of 160",
-      "title_ja": "AIの採点者は、文章が長いだけで正しい答えだと勘違いしてしまうことがわかりました",
+      "title_ja": "AIの採点ミス：文章が長いというだけで賢いと勘違いしてしまうことが判明",
       "url": "https://dev.to/vladimir_beskorovainyi/llm-as-a-judge-i-made-the-wrong-answer-longer-and-right-verdicts-fell-from-144-to-116-of-160-2nig",
-      "likes": 37,
-      "comments": 201,
+      "likes": 38,
+      "comments": 225,
       "published_at": "2026-12-25",
       "lang": "en",
-      "score": 450.0,
+      "score": 499.0,
       "summary": [
-        "AIのテストで正解する答えをわざと長くしたらAIの採点ミスが増えた",
-        "中身が薄くても長いだけで正しいと誤解するAIの弱点が見つかった",
-        "AIを正しく使いたい人やAIの仕組みをより良くしたい人に関係する"
+        "AIが別のAIの答えを採点するときの大きな弱点が分かった",
+        "内容は同じでも適当に長く書くだけで正しく評価されなくなる",
+        "人間のような思い込みや偏りがAIの審査にも存在している"
       ],
-      "highlight": "AIが文章の長さにごまかされない賢い仕組みにアップデートされるようになる"
+      "highlight": "AIに仕事を任せるときに賢さを正しく見極めるのが難しくなった"
     },
     {
       "rank": 2,
@@ -25,35 +25,35 @@
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "title_ja": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "likes": 78,
+      "likes": 125,
       "comments": 0,
       "published_at": "2026-12-29",
       "lang": "ja",
-      "score": 96.0,
+      "score": 133.0,
       "summary": [
-        "AIを上手に使いこなすための大切なコツを解説",
-        "面倒な作業をAIにお任せして効率よく進められる",
-        "これからの時代を生きるすべての人に関係する"
+        "AIを上手に使いこなすための大切なコツを紹介",
+        "面倒な作業をAIにお任せして効率よく動ける",
+        "これからの時代を生きるすべての人に役立つ話"
       ],
-      "highlight": "誰でも簡単にAIを相棒にして仕事や勉強をサクサク進められるようになった"
+      "highlight": "AIが相棒になって面倒な作業を全部やってくれるようになった"
     },
     {
       "rank": 3,
       "source": "note",
-      "title": "AIに訛りがうつっちゃった！？ ゲームで気づいた人間らしさ。",
-      "title_ja": "AIに訛りがうつっちゃった！？ ゲームで気づいた人間らしさ。",
-      "url": "https://note.com/m_naoki_819/n/n43ebb435280d",
+      "title": "AIで研究者は不要になるのか？ 現役博士が語る、AI研究の落とし穴",
+      "title_ja": "AIで研究者は不要になるのか？現役博士が語る、AI研究の落とし穴",
+      "url": "https://note.com/drstudyroom/n/n213471f2f0c8",
       "likes": 0,
       "comments": 0,
-      "published_at": "2026-12-31",
+      "published_at": "2027-01-01",
       "lang": "ja",
-      "score": 96.0,
+      "score": 51.0,
       "summary": [
-        "AIが人間の言葉のクセを真似するようになりました",
-        "ゲームの中でAIが地域の言葉を話す変化が見られます",
-        "AIがもっと人間らしく身近な存在になっていきます"
+        "AIが進歩しても人間の研究者がすぐ消えることはない",
+        "AIは便利な道具だが間違った情報を信じ込む弱点がある",
+        "これからはAIを正しく使いこなす人間がもっと大切になる"
       ],
-      "highlight": "AIが人間のクセを覚えてもっと人間らしく話せるようになった"
+      "highlight": "AIがどれだけ賢くなっても人間の仕事はなくならないことがわかった"
     }
   ],
   "trending_keywords": [
