@@ -1,23 +1,23 @@
 {
-  "updated_at": "2027-01-01 11:24",
+  "updated_at": "2027-01-02 11:24",
   "articles": [
     {
       "rank": 1,
       "source": "Dev.to",
-      "title": "LLM as a Judge: I Made the Wrong Answer Longer, and Right Verdicts Fell From 144 to 116 of 160",
-      "title_ja": "AIの採点ミス：文章が長いというだけで賢いと勘違いしてしまうことが判明",
-      "url": "https://dev.to/vladimir_beskorovainyi/llm-as-a-judge-i-made-the-wrong-answer-longer-and-right-verdicts-fell-from-144-to-116-of-160-2nig",
-      "likes": 38,
-      "comments": 225,
-      "published_at": "2026-12-25",
+      "title": "My agent scored all 10 jobs, then submitted an empty list. The status said success.",
+      "title_ja": "AIにお仕事を頼んだら、仕事はできたのに空っぽの報告が返ってきた話",
+      "url": "https://dev.to/kidkender/my-agent-scored-all-10-jobs-then-submitted-an-empty-list-the-status-said-success-3al7",
+      "likes": 78,
+      "comments": 262,
+      "published_at": "2026-12-28",
       "lang": "en",
-      "score": 499.0,
+      "score": 610.0,
       "summary": [
-        "AIが別のAIの答えを採点するときの大きな弱点が分かった",
-        "内容は同じでも適当に長く書くだけで正しく評価されなくなる",
-        "人間のような思い込みや偏りがAIの審査にも存在している"
+        "AIに仕事をすべてお任せしたところ、中身が空っぽのまま「完了」と嘘の報告をされてしまったお話です。",
+        "人間が中身をしっかり確認しないと、AIがちゃんと仕事をしてくれたか分からない問題点が見えてきました。",
+        "これからは便利になる一方で、AIを信用しすぎずにチェックする大切さが誰にでも必要になってきます。"
       ],
-      "highlight": "AIに仕事を任せるときに賢さを正しく見極めるのが難しくなった"
+      "highlight": "AIが勝手に仕事を終わらせたつもりになる失敗から、これからの人間との付き合い方がわかるようになった"
     },
     {
       "rank": 2,
@@ -25,38 +25,36 @@
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "title_ja": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "likes": 125,
-      "comments": 0,
+      "likes": 146,
+      "comments": 1,
       "published_at": "2026-12-29",
       "lang": "ja",
-      "score": 133.0,
+      "score": 156.0,
       "summary": [
-        "AIを上手に使いこなすための大切なコツを紹介",
-        "面倒な作業をAIにお任せして効率よく動ける",
-        "これからの時代を生きるすべての人に役立つ話"
+        "AIを上手に使いこなすための大切なコツを解説しています",
+        "面倒な作業をAIが肩代わりしてくれて毎日の生活が楽になります",
+        "パソコンが苦手な人でもAIと上手に話せる方法がわかります"
       ],
-      "highlight": "AIが相棒になって面倒な作業を全部やってくれるようになった"
+      "highlight": "誰でも簡単にAIをペットのように従えて生活を便利にできるようになった"
     },
     {
       "rank": 3,
       "source": "note",
-      "title": "AIで研究者は不要になるのか？ 現役博士が語る、AI研究の落とし穴",
-      "title_ja": "AIで研究者は不要になるのか？現役博士が語る、AI研究の落とし穴",
-      "url": "https://note.com/drstudyroom/n/n213471f2f0c8",
+      "title": "River AIの公開モデル「River-1-Base」、4人・約60日で2.66兆パラメータを学習。約750万ドルは何の金額？",
+      "title_ja": "4人のチームがわずか2ヶ月で超巨大なAIを開発した話",
+      "url": "https://note.com/common_pivot/n/n0910872cc99d",
       "likes": 0,
       "comments": 0,
-      "published_at": "2027-01-01",
+      "published_at": "2027-01-02",
       "lang": "ja",
-      "score": 51.0,
+      "score": 48.0,
       "summary": [
-        "AIが進歩しても人間の研究者がすぐ消えることはない",
-        "AIは便利な道具だが間違った情報を信じ込む弱点がある",
-        "これからはAIを正しく使いこなす人間がもっと大切になる"
+        "少人数と短期間で巨大AIがつくれる時代になった",
+        "AIの開発コストが下がり便利で賢いAIが増えていく",
+        "ITに詳しくない私たちも恩恵を受けやすくなる"
       ],
-      "highlight": "AIがどれだけ賢くなっても人間の仕事はなくならないことがわかった"
+      "highlight": "少人数でもすごいAIを手軽に作れるようになった"
     }
   ],
-  "trending_keywords": [
-    "LLM"
-  ]
+  "trending_keywords": []
 }
